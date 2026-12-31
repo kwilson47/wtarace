@@ -15,3 +15,6 @@ export function findTournament(tournaments: Tournament[], id: string): Tournamen
   if (!tournament) throw new Error(`Unknown tournament "${id}"`);
   return tournament;
 }
+
+/** A team event (the United Cup): points go by matches won, so there are no rounds, draw or single winner. */
+export const isTeamEvent = (t: { drawType: string }) => t.drawType === 'united-cup';

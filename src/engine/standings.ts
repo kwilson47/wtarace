@@ -2,7 +2,7 @@ import type { Player, Rules, Tournament } from '../data/schema';
 import { applyScenario } from './applyScenario';
 import { countRace, officialRace, type CountedRace } from './countRace';
 import { findTournament } from './lookup';
-import { eventsShort, isChampion, isEligible, selectQualifiers, type QualifierKind } from './qualification';
+import { eventsShort, isChampion, minimumWeeksLeft, selectQualifiers, type QualifierKind } from './qualification';
 import type { Scenario } from './types';
 import { expectedZeroPointers } from './expected';
 
@@ -23,6 +23,7 @@ export interface StandingRow {
   /** Positive = moved up. */
   rankChange: number;
   qualified: boolean;
+  /** Meets the event minimum, or (when `allowTime` was asked for) has plenty of time to. */
   eligible: boolean;
   /** Events still needed to meet the event minimum; 0 when eligible. */
   eventsShort: number;
@@ -54,7 +55,18 @@ function ranks(entries: RankEntry[], tournaments: Tournament[], rules: Rules): M
   return new Map(sorted.map((e, i) => [e.id, i + 1]));
 }
 
-export function projectStandings(players: Player[], scenario: Scenario, tournaments: Tournament[], rules: Rules): StandingRow[] {
+/**
+ * `allowTime`: treat a player short of the event minimum as eligible while at least twice as many weeks as she needs
+ * are still to come. Early in a season nobody has played enough events, and without this nobody would be projected
+ * to qualify. Simulations and certainty checks leave it off: there, the season is played out.
+ */
+export function projectStandings(
+  players: Player[],
+  scenario: Scenario,
+  tournaments: Tournament[],
+  rules: Rules,
+  { allowTime = false }: { allowTime?: boolean } = {},
+): StandingRow[] {
   const current = players.map((p) => ({ id: p.id, race: officialRace(p.results, tournaments, rules) }));
   // Projections include zero-pointers committed players are about to get; the current (official) totals don't.
   const projectedResults = players.map((p) => [...applyScenario(p, scenario, tournaments, rules), ...expectedZeroPointers(p, tournaments)]);
@@ -64,8 +76,8 @@ export function projectStandings(players: Player[], scenario: Scenario, tourname
   }));
   const currentRanks = ranks(current, tournaments, rules);
   const projectedRanks = ranks(projected, tournaments, rules);
-  const eligible = players.map((p, i) => isEligible(projectedResults[i]!, p.eventMinimumWaived, tournaments, rules));
   const short = players.map((p, i) => eventsShort(projectedResults[i]!, p.eventMinimumWaived, tournaments, rules));
+  const eligible = short.map((n, i) => n === 0 || (allowTime && minimumWeeksLeft(projectedResults[i]!, tournaments, rules) >= 2 * n));
   const qualifiers = selectQualifiers(
     players.map((p, i) => ({
       playerId: p.id,

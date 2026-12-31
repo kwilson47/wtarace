@@ -1,5 +1,6 @@
 import { useRef, useState, type ReactNode } from 'react';
 import type { Season, Tournament } from '../data/schema';
+import { seasonBase } from '../data/seasons';
 import { buildBracket, finalists, type Slot } from '../draws/bracket';
 import type { DrawFile } from '../draws/drawSchema';
 import { applyPicks, clearTournamentPicks, pickedRounds, pickWinner, type PickedMatch } from '../draws/picks';
@@ -25,7 +26,7 @@ function Name({ wtaId, draw, season, plain = false, round }: { wtaId: Slot; draw
   return (
     <>
       {p?.country && <span aria-hidden="true">{flagEmoji(p.country)} </span>}
-      {tracked && !plain ? <a href={`/players/${tracked.id}/`}>{label}</a> : label}
+      {tracked && !plain ? <a href={`${seasonBase(season.rules.season)}/players/${tracked.id}/`}>{label}</a> : label}
       {tag}
     </>
   );
@@ -80,7 +81,7 @@ function TrackedPlayers({ season, t }: { season: Season; t: Tournament }) {
           {rows.map(({ p, text }) => (
             <li key={p.id}>
               <span aria-hidden="true">{flagEmoji(p.country)} </span>
-              <a href={`/players/${p.id}/`}>{p.name}</a>
+              <a href={`${seasonBase(season.rules.season)}/players/${p.id}/`}>{p.name}</a>
               {` — ${text}`}
             </li>
           ))}
@@ -176,7 +177,7 @@ export function TournamentPage({ season, tournamentId, draw }: Props) {
   };
   return (
     <div className="app tournament-page">
-      <SiteNav current="tournaments" />
+      <SiteNav current="tournaments" base={seasonBase(season.rules.season)} />
       <header className="header">
         <h1>{`${t.name} ${year}`}</h1>
         <p className="player-status">

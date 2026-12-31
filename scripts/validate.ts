@@ -1,30 +1,41 @@
 import { readFileSync } from 'node:fs';
+import { ARCHIVED_SEASONS, CURRENT_SEASON } from '../src/data/seasons';
 import { validateSeason } from '../src/data/validateSeason';
 import { validateDrawFiles } from '../src/draws/validateDraws';
 import { validateMatchFiles } from '../src/season/validateMatches';
 import { validateHistory } from '../src/history/validateHistory';
 import { parseScenarioNotes } from '../src/data/scenarioNotes';
-import { readDrawFiles, readHistory, readMatchFiles } from '../src/update/writeData';
+import { readData, readDrawFiles, readHistory, readMatchFiles } from '../src/update/writeData';
 
-const read = (file: string): unknown => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), 'utf8'));
+const dataDir = new URL('../data/', import.meta.url).pathname;
+const errors: string[] = [];
 
-const errors = validateSeason({
-  rules: read('rules.json'),
-  tournaments: read('tournaments.json'),
-  players: read('players.json'),
-  meta: read('meta.json'),
-});
+/** Checks one season's files; archived seasons are held to the same standard as the current one. */
+function check(dir: string, year: number): void {
+  const label = year === CURRENT_SEASON ? '' : `[${year}] `;
+  const raw = readData(dir);
+  const playerIds = raw.players.map((p) => p.id);
+  const history = readHistory(dir);
+  const found = [
+    ...validateSeason(raw),
+    ...validateMatchFiles(readMatchFiles(dir), playerIds),
+    ...validateDrawFiles(readDrawFiles(dir), raw.tournaments.map((t) => t.id)),
+    ...(history ? validateHistory(history, playerIds) : []),
+    ...(raw.rules.season === year ? [] : [`rules.json is for ${raw.rules.season}, not ${year}`]),
+  ];
+  errors.push(...found.map((e) => label + e));
+}
 
-const players = read('players.json') as { id: string }[];
-errors.push(...validateMatchFiles(readMatchFiles(new URL('../data/', import.meta.url).pathname), players.map((p) => p.id)));
-const tournaments = read('tournaments.json') as { id: string }[];
-errors.push(...validateDrawFiles(readDrawFiles(new URL('../data/', import.meta.url).pathname), tournaments.map((t) => t.id)));
-const history = readHistory(new URL('../data/', import.meta.url).pathname);
-if (history) errors.push(...validateHistory(history, players.map((p) => p.id)));
+check(dataDir, CURRENT_SEASON);
+for (const year of ARCHIVED_SEASONS) check(`${dataDir}archive/${year}/`, year);
 try {
-  parseScenarioNotes(read('scenarios.json'));
+  parseScenarioNotes(JSON.parse(readFileSync(`${dataDir}scenarios.json`, 'utf8')));
 } catch (e) {
   errors.push(`scenarios.json: ${e instanceof Error ? e.message : String(e)}`);
+}
+// The homepage's title and link preview are written by hand, so make sure they moved on with the season.
+if (!readFileSync(new URL('../index.html', import.meta.url), 'utf8').includes(`<title>Race to the WTA Finals ${CURRENT_SEASON}`)) {
+  errors.push(`index.html: the title doesn't say ${CURRENT_SEASON}`);
 }
 
 if (errors.length > 0) {

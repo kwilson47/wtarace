@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
-import { season } from './data/season';
+import { loadSeason } from './data/loadSeason';
+import { ArchiveHome } from './ui/ArchiveHome';
 import type { DrawFile } from './draws/drawSchema';
 import { tournamentFacts, type TournamentFact } from './draws/facts';
 import type { RaceHistory } from './history/historySchema';
@@ -17,9 +18,9 @@ const devHistory: Record<string, { default: RaceHistory }> = import.meta.env.DEV
   ? import.meta.glob<{ default: RaceHistory }>('../data/race-history.json', { eager: true })
   : {};
 
-type Data = { page: 'tournaments'; facts: Record<string, TournamentFact> } | { page: 'players' } | { page: 'history'; history: RaceHistory | null };
+type Data = { archived?: number } & ({ page: 'tournaments'; facts: Record<string, TournamentFact> } | { page: 'players' } | { page: 'history'; history: RaceHistory | null } | { page: 'archive' });
 
-function pageData(): Data {
+async function pageData(): Promise<Data> {
   const embedded = document.getElementById('page-data');
   if (embedded) return JSON.parse(embedded.textContent ?? '{}') as Data;
   const asked = new URLSearchParams(window.location.search).get('page');
@@ -27,14 +28,17 @@ function pageData(): Data {
   const page = window.location.pathname.startsWith('/players') || asked === 'players' ? 'players' : 'tournaments';
   if (page === 'players') return { page };
   const draws = Object.fromEntries(Object.entries(devDraws).map(([path, mod]) => [path.replace(/^.*\/([^/]+)\.json$/, '$1'), mod.default]));
-  return { page, facts: tournamentFacts(season, draws) };
+  return { page, facts: tournamentFacts(await loadSeason(), draws) };
 }
 
-const data = pageData();
+const data = await pageData();
 const root = document.getElementById('root')!;
+const season = await loadSeason(data.archived);
 const app = (
   <StrictMode>
-    {data.page === 'players' ? (
+    {data.page === 'archive' ? (
+      <ArchiveHome season={season} />
+    ) : data.page === 'players' ? (
       <PlayersIndex season={season} />
     ) : data.page === 'history' ? (
       <RaceHistoryPage season={season} history={data.history} />

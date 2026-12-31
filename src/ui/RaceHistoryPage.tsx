@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
 import type { Season } from '../data/schema';
+import { seasonBase } from '../data/seasons';
 import { projectStandings } from '../engine/standings';
 import type { RaceHistory } from '../history/historySchema';
 import { PALETTE, RaceChart } from './RaceChart';
+import { SeasonPicker } from './SeasonPicker';
 import { SiteNav } from './SiteNav';
 import { UpdatedTime } from './UpdatedTime';
 
@@ -90,10 +92,11 @@ export function RaceHistoryPage({ season, history }: { season: Season; history: 
   );
   return (
     <div className="app list-page">
-      <SiteNav current="standings" />
+      <SiteNav current="standings" base={seasonBase(season.rules.season)} />
       <header className="header">
         <h1>Race over time</h1>
         <p className="intro">{`The ${season.rules.season} race as the WTA published it each week. Choose up to ${MAX} players to compare.`}</p>
+        <SeasonPicker season={season.rules.season} path="/race-history/" />
         <UpdatedTime iso={season.meta.lastUpdated} />
       </header>
       <main>{body}</main>

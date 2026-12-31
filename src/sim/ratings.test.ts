@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { season as realSeason } from '../data/season';
-import { readMatchFiles } from '../update/writeData';
+import { parseOrThrow } from '../data/schema';
+import { readData, readMatchFiles } from '../update/writeData';
 import { buildRatings, collectMatches, kFactor, priorFromRank, winChance } from './ratings';
 import { rec, withIds } from './testHelpers';
 
@@ -38,8 +38,9 @@ describe('ratings', () => {
     expect(r.latestRank.get(10)).toBe(50);
   });
 
-  it("predicts this season's matches better than a coin flip", () => {
-    const r = buildRatings(realSeason, readMatchFiles('data'));
+  it("predicts the 2026 season's matches better than a coin flip", () => {
+    const dir = 'data/archive/2026';
+    const r = buildRatings(parseOrThrow(readData(dir)), readMatchFiles(dir));
     console.log(`Ratings: ${r.matches} matches, Brier ${r.brier.toFixed(4)} (coin flip 0.25)`);
     expect(r.matches).toBeGreaterThan(1000);
     expect(r.brier).toBeLessThan(0.24);

@@ -1,5 +1,5 @@
 import type { Player, Rules, Tournament } from '../data/schema';
-import { pointsTable, roundIndex } from './lookup';
+import { isTeamEvent, pointsTable, roundIndex } from './lookup';
 import { pickProblem, type PickProblem } from './picks';
 import { meetingFromTop } from './drawMeeting';
 import { pickKey, splitPickKey, type Scenario } from './types';
@@ -38,6 +38,7 @@ function aliveRound(player: Player, t: Tournament): string | undefined {
 }
 
 function capacityWarnings(t: Tournament, scenario: Scenario, players: Player[], rules: Rules): Warning[] {
+  if (isTeamEvent(t)) return []; // any number of players can win the same number of matches
   const table = pointsTable(rules, t.drawType);
   const last = table.length - 1;
   const exact = new Map<number, string[]>();

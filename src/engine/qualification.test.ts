@@ -88,6 +88,28 @@ describe('projectStandings qualification', () => {
   });
 });
 
+describe('allowTime', () => {
+  const cat = (raw: ReturnType<typeof rawSeason>, allowTime: boolean) => {
+    const s = parseOrThrow(raw);
+    return projectStandings(s.players, {}, s.tournaments, s.rules, { allowTime }).find((r) => r.playerId === 'cat')!;
+  };
+  /** Cat is one event short; two weeks with a WTA 500 are still to come. */
+  const early = () => {
+    const raw = rawSeason();
+    raw.tournaments.push({ ...raw.tournaments.find((t) => t.id === 'next')!, id: 'later', name: 'Later Open', startDate: '2026-10-19', endDate: '2026-10-25' });
+    return raw;
+  };
+
+  it('counts a player short of the minimum as eligible while there are twice the weeks she needs', () => {
+    expect(cat(early(), true)).toMatchObject({ eligible: true, eventsShort: 1 });
+    expect(cat(early(), false).eligible).toBe(false);
+  });
+
+  it('stops once time is short', () => {
+    expect(cat(rawSeason(), true).eligible).toBe(false);
+  });
+});
+
 describe('eventsShort', () => {
   const short = (id: string) => {
     const p = season.players.find((x) => x.id === id)!;

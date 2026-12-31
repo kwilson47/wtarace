@@ -1,4 +1,5 @@
 import { linesFromDrawFeed } from './draws';
+import { isTeamEvent } from '../engine/lookup';
 import type { LiveMatch } from './feedTypes';
 import { calendarEvent, mainSinglesMatches, sameMembers, singlesList, tableOf, type Ctx, type RawPlayer, type RawTournament } from './shared';
 
@@ -166,6 +167,7 @@ export function updateEvents(ctx: Ctx): void {
       delete t.entries;
       ctx.changes.push(`${t.name}: under way`);
     }
+    if (isTeamEvent(t)) continue; // no singles draw, entry list or match feed: credited from the players' feeds once it's over
     const sheet = sheetLines(ctx, t);
     if (sheet) setByesFromLines(ctx, t, sheet);
     else if (matches.length > 0) setByes(ctx, t, matches, drawIds);

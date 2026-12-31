@@ -1,5 +1,5 @@
 {
-  "season": 2026,
+  "season": 2027,
   "maxCountedResults": 18,
   "requiredGroups": [
     {
@@ -338,5 +338,10 @@
       ]
     }
   },
-  "trackedPlayerCount": 46
+  "trackedPlayerCount": 82,
+  "wta500Requirement": 4,
+  "display": {
+    "certainty": false,
+    "chances": false
+  }
 }

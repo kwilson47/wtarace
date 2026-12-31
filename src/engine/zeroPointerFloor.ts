@@ -6,8 +6,6 @@ import { pointsTable } from './lookup';
 import { splitPickKey, type Scenario } from './types';
 
 const COMMITMENT_CATEGORIES = ['GS', 'WTA1000C', 'WTA1000'];
-/** The WTA 500 commitment for a player accepted into six or more (R §II.A.2): the most it can be. */
-const WTA500_REQUIREMENT = 6;
 
 const zp = (tournamentId: string): Result => ({ tournamentId, round: ZERO_POINTER_ROUND, points: 0 });
 
@@ -52,7 +50,7 @@ function withShortfall(player: Player, results: Result[], scenario: Scenario, to
   const picked = new Set(Object.keys(scenario).map((k) => splitPickKey(k).tournamentId));
   const weeks500 = remainingWeeks(tournaments).filter((w) => w.some((t) => t.category === 'WTA500'));
   const playing500 = weeks500.filter((w) => w.some((t) => t.category === 'WTA500' && picked.has(t.id))).length;
-  const more = Math.min(weeks500.length - playing500, Math.max(0, WTA500_REQUIREMENT - played500 - stored500 - playing500));
+  const more = Math.min(weeks500.length - playing500, Math.max(0, rules.wta500Requirement - played500 - stored500 - playing500));
   const template = tournaments.find((t) => t.category === 'WTA500') ?? tournaments[0]!;
   const extra: Tournament[] = Array.from({ length: more }, (_, i) => ({
     ...template,

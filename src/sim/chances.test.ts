@@ -1,11 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { season as realSeason } from '../data/season';
 import { eliminatedPlayers } from '../engine/elimination';
 import { splitPickKey } from '../engine/types';
-import { readDrawFiles, readMatchFiles } from '../update/writeData';
+import { parseOrThrow } from '../data/schema';
+import { readData, readDrawFiles, readMatchFiles } from '../update/writeData';
 import { prepareSimulation, simulateChances, simulateRun } from './chances';
 import { mulberry32 } from './random';
 import { withIds } from './testHelpers';
+
+// The finished 2026 season: real data that no longer changes.
+const dir = 'data/archive/2026';
+const realSeason = parseOrThrow(readData(dir));
 
 const small = () => {
   const s = withIds();
@@ -43,7 +47,6 @@ describe('qualification chances', () => {
   });
 
   it('on real data: values in range, announced qualifiers at 1, eliminated players at 0', () => {
-    const dir = 'data';
     const chances = simulateChances(realSeason, readMatchFiles(dir), readDrawFiles(dir), { runs: 200, seed: 1 });
     expect(Object.keys(chances)).toHaveLength(realSeason.players.length);
     for (const p of realSeason.players) {

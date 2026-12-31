@@ -1,6 +1,8 @@
 import type { Season, Tournament } from '../data/schema';
+import { seasonBase } from '../data/seasons';
 import type { TournamentFact } from '../draws/facts';
 import { categoryLabel, formatDates } from './format';
+import { SeasonPicker } from './SeasonPicker';
 import { SiteNav } from './SiteNav';
 import { UpdatedTime } from './UpdatedTime';
 
@@ -25,10 +27,11 @@ export function TournamentsIndex({ season, facts }: { season: Season; facts: Rec
   const fact = (t: Tournament) => facts[t.id] ?? NONE;
   return (
     <div className="app list-page">
-      <SiteNav current="tournaments" />
+      <SiteNav current="tournaments" base={seasonBase(season.rules.season)} />
       <header className="header">
         <h1>{`Tournaments: ${season.rules.season} race`}</h1>
         <p className="intro">Every event that counts toward the race, with its draw and results.</p>
+        <SeasonPicker season={season.rules.season} path="/tournaments/" />
         <UpdatedTime iso={season.meta.lastUpdated} />
       </header>
       <main>

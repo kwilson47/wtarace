@@ -17,6 +17,13 @@ describe('checkScenario', () => {
     ]);
   });
 
+  it('lets any number of players win the same number of matches at a team event', () => {
+    const raw = rawSeason();
+    raw.rules.pointsTables['united-cup'] = raw.rules.pointsTables.d32!;
+    raw.tournaments = raw.tournaments.map((t) => (t.id === 'next' ? { ...t, drawType: 'united-cup' } : t));
+    expect(check({ [pickKey('ana', 'next')]: 'W', [pickKey('bea', 'next')]: 'W' }, parseOrThrow(raw))).toEqual([]);
+  });
+
   it('counts alive, unpicked players toward how many can reach a round', () => {
     const raw = rawSeason();
     for (const p of raw.players) {

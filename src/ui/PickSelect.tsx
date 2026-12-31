@@ -1,4 +1,5 @@
 import type { Player, RoundPoints, Rules, Tournament } from '../data/schema';
+import { isTeamEvent } from '../engine/lookup';
 import { pickOptions } from '../engine/picks';
 
 /** Short round names so the dropdowns fit on a phone: R32, QF, SF, final; anything else keeps its label. */
@@ -31,7 +32,7 @@ export function PickSelect({ player, tournament, rules, value, onChange, message
           <option value="">{options.allowNone ? 'Not playing' : `Alive in ${options.currentRound ? shortRound(options.currentRound) : ''} — no pick`}</option>
           {options.rounds.map((r, i) => (
             <option key={r.round} value={r.round}>
-              {i === options.rounds.length - 1 ? r.label : `Lost in ${shortRound(r)}`}
+              {i === options.rounds.length - 1 || isTeamEvent(tournament) ? r.label : `Lost in ${shortRound(r)}`}
             </option>
           ))}
         </select>

@@ -1,12 +1,17 @@
 import type { Player, Tournament } from '../data/schema';
 import { validateSeason } from '../data/validateSeason';
+import { isTeamEvent } from '../engine/lookup';
 import { expectedZeroPointers } from '../engine/expected';
-import { mainSinglesMatches, yearOf, type Ctx, type RawPlayer, type RawSeason, type RawTournament } from './shared';
+import { calendarEvent, mainSinglesMatches, tableOf, yearOf, type Ctx, type RawPlayer, type RawSeason, type RawTournament } from './shared';
 
-/** Events we still store as in progress whose final has been played. */
+/** Events we still store as in progress whose final has been played (a team event: that the calendar calls past). */
 export function finishedEvents(ctx: Ctx): RawTournament[] {
   return ctx.raw.tournaments.filter(
-    (t) => t.status === 'in-progress' && mainSinglesMatches(ctx, t).some((m) => String(m.RoundID).trim() === 'F' && m.MatchState === 'F'),
+    (t) =>
+      t.status === 'in-progress' &&
+      (isTeamEvent(t)
+        ? calendarEvent(ctx, t)?.status === 'past'
+        : mainSinglesMatches(ctx, t).some((m) => String(m.RoundID).trim() === 'F' && m.MatchState === 'F')),
   );
 }
 
@@ -19,6 +24,26 @@ function postedPoints(ctx: Ctx, p: RawPlayer, t: RawTournament): number | undefi
   return points.length ? Math.max(...points) : undefined;
 }
 
+/**
+ * A finished team event: everyone with posted points there gets a result, its round read from the points (each number
+ * of wins has its own). Null while nobody's points are posted. Someone whose points aren't posted yet but are in the
+ * official totals fails the reproduction check, so the event waits.
+ */
+function creditTeamEvent(ctx: Ctx, raw: RawSeason, t: RawTournament): string[] | null {
+  let credited = 0;
+  for (const p of raw.players) {
+    const points = postedPoints(ctx, p, t);
+    if (points === undefined || p.results.some((r) => r.tournamentId === t.id)) continue;
+    const round = tableOf(ctx, t).find((r) => r.points === points)?.round;
+    if (!round) return null;
+    p.results.push({ tournamentId: t.id, round, points });
+    credited++;
+  }
+  if (credited === 0) return null;
+  raw.tournaments.find((x) => x.id === t.id)!.status = 'completed';
+  return [`${t.name}: results added for ${credited} players`];
+}
+
 /** Her stored events as the WTA counts them: results at completed events, plus zero-pointers. */
 const storedEvents = (raw: RawSeason, p: RawPlayer) =>
   p.results.filter((r) => r.round === 'ZP' || raw.tournaments.find((x) => x.id === r.tournamentId)?.status === 'completed').length;
@@ -29,6 +54,7 @@ const storedEvents = (raw: RawSeason, p: RawPlayer) =>
  * any player's points aren't posted.
  */
 function credit(ctx: Ctx, raw: RawSeason, t: RawTournament): string[] | null {
+  if (isTeamEvent(t)) return creditTeamEvent(ctx, raw, t);
   const lines: string[] = [];
   for (const p of raw.players) {
     const expected = expectedZeroPointers({ ...p, live: p.live ?? [] } as Player, [{ ...t, byes: t.byes ?? [] } as Tournament]);

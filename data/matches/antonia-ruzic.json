@@ -1,0 +1,80 @@
+[
+  {
+    "tournamentId": 1074,
+    "year": 2026,
+    "tournament": "Hong Kong",
+    "level": "WTA 250",
+    "team": false,
+    "surface": "Hard",
+    "indoor": false,
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-08",
+    "qualifying": false,
+    "round": 1,
+    "roundName": "R32",
+    "opponent": {
+      "id": 329198,
+      "name": "Alina Charaeva",
+      "country": "AM",
+      "seed": null,
+      "entry": null,
+      "rank": 82
+    },
+    "won": true,
+    "score": "7-6(5) 6-4",
+    "outcome": "played",
+    "points": 54
+  },
+  {
+    "tournamentId": 1074,
+    "year": 2026,
+    "tournament": "Hong Kong",
+    "level": "WTA 250",
+    "team": false,
+    "surface": "Hard",
+    "indoor": false,
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-08",
+    "qualifying": false,
+    "round": 2,
+    "roundName": "R16",
+    "opponent": {
+      "id": 326376,
+      "name": "Xinyu Wang",
+      "country": "CN",
+      "seed": 6,
+      "entry": null,
+      "rank": 38
+    },
+    "won": true,
+    "score": "6-3 4-6 6-2",
+    "outcome": "played",
+    "points": 54
+  },
+  {
+    "tournamentId": 1074,
+    "year": 2026,
+    "tournament": "Hong Kong",
+    "level": "WTA 250",
+    "team": false,
+    "surface": "Hard",
+    "indoor": false,
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-08",
+    "qualifying": false,
+    "round": 3,
+    "roundName": "Q",
+    "opponent": {
+      "id": 330332,
+      "name": "Alexandra Eala",
+      "country": "PH",
+      "seed": 2,
+      "entry": null,
+      "rank": 17
+    },
+    "won": false,
+    "score": "7-6(7) 7-5",
+    "outcome": "played",
+    "points": 54
+  }
+]

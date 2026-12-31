@@ -139,7 +139,7 @@ export function addNewPlayers(ctx: Ctx): void {
   for (const row of newcomers(ctx.raw, ctx.snap)) {
     // Someone in only the live top 40 is added once her season reproduces; until then she's a note, not a block.
     const report = (problem: string): void => {
-      if (row.ranking > TOP) ctx.notes.push(`Not tracked yet (live top ${TOP} only): ${problem}`);
+      if (row.ranking > TOP) ctx.notes.push(`Not tracked yet (outside the top ${TOP}): ${problem}`);
       else ctx.problems.push(problem);
     };
     const name = row.player.fullName;

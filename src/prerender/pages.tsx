@@ -1,5 +1,7 @@
 import { renderToString } from 'react-dom/server';
 import type { Season } from '../data/schema';
+import { seasonBase } from '../data/seasons';
+import { ArchiveHome } from '../ui/ArchiveHome';
 import type { MatchRecord } from '../season/matchSchema';
 import { seasonSummary, type SeasonSummary } from '../season/seasonSummary';
 import { App } from '../ui/App';
@@ -27,6 +29,17 @@ function fillRoot(template: string, app: string): string {
   const end = template.indexOf(END);
   if (start < 0 || end < start) throw new Error('The page template is missing the <!--app-start--> / <!--app-end--> markers.');
   return (template.slice(0, start) + app + template.slice(end + END.length)).replace('<div id="root">', '<div id="root" data-ssr="">');
+}
+
+/** What an archived season's page embeds so the browser loads that season's data; nothing for the current one. */
+const archived = (season: Season) => (seasonBase(season.rules.season) ? { archived: season.rules.season } : {});
+
+/** A finished season's standings, at /<year>/. */
+export function archiveHomeHtml(template: string, season: Season): string {
+  const year = season.rules.season;
+  const title = `Race to the WTA Finals ${year}: final standings`;
+  const description = `The final standings of the ${year} Race to the WTA Finals, with every player's results.`;
+  return fillPage(template, renderToString(<ArchiveHome season={season} />), headTags(title, description, `${SITE}/${year}/`, 'website'), { page: 'archive', ...archived(season) });
 }
 
 /** The homepage, with the simulated chances rendered and embedded (null leaves them out). */
@@ -81,16 +94,16 @@ export function playerHistory(history: RaceHistory | null, playerId: string): Pl
   return history && weeks ? { dates: history.dates, weeks, eighth: history.eighth } : null;
 }
 
-export function playerHtml(template: string, season: Season, playerId: string, matches: MatchRecord[] | null, history: PlayerHistory | null = null): string {
+export function playerHtml(template: string, season: Season, playerId: string, matches: MatchRecord[] | null, history: PlayerHistory | null = null, seasons: readonly number[] = []): string {
   const player = season.players.find((p) => p.id === playerId)!;
   const title = `${player.name}: ${season.rules.season} season results`;
   const summary = matches ? seasonSummary(matches, season.meta.lastUpdated.slice(0, 10)) : null;
   const description = seasonDescription(player.name, season.rules.season, summary);
   return fillPage(
     template,
-    renderToString(<PlayerPage season={season} playerId={playerId} matches={matches} history={history} />),
-    headTags(title, description, `${SITE}/players/${playerId}/`, 'profile'),
-    { playerId, matches, history },
+    renderToString(<PlayerPage season={season} playerId={playerId} matches={matches} history={history} seasons={seasons} />),
+    headTags(title, description, `${SITE}${seasonBase(season.rules.season)}/players/${playerId}/`, 'profile'),
+    { playerId, matches, history, ...(seasons.length ? { seasons } : {}), ...archived(season) },
   );
 }
 
@@ -118,35 +131,44 @@ export function tournamentHtml(template: string, season: Season, tournamentId: s
     template,
     renderToString(<TournamentPage season={season} tournamentId={tournamentId} draw={draw} />),
     headTags(`${t.name} ${t.startDate.slice(0, 4)}: draw and results`, tournamentDescription(season, tournamentId, draw), `${SITE}/tournaments/${tournamentId}/`, 'website'),
-    { tournamentId, draw },
+    { tournamentId, draw, ...archived(season) },
   );
 }
 
 export function tournamentsIndexHtml(template: string, season: Season, facts: Record<string, TournamentFact>): string {
   const title = `Tournaments: ${season.rules.season} Race to the WTA Finals`;
   const description = `Every event in the ${season.rules.season} Race to the WTA Finals: live, upcoming and completed, with draws, results and champions.`;
-  return fillPage(template, renderToString(<TournamentsIndex season={season} facts={facts} />), headTags(title, description, `${SITE}/tournaments/`, 'website'), { page: 'tournaments', facts });
+  return fillPage(template, renderToString(<TournamentsIndex season={season} facts={facts} />), headTags(title, description, `${SITE}${seasonBase(season.rules.season)}/tournaments/`, 'website'), { page: 'tournaments', facts, ...archived(season) });
 }
 
 export function playersIndexHtml(template: string, season: Season): string {
   const title = `Players: ${season.rules.season} Race to the WTA Finals`;
   const description = `Every player we track in the ${season.rules.season} Race to the WTA Finals, in race order, with her season match by match.`;
-  return fillPage(template, renderToString(<PlayersIndex season={season} />), headTags(title, description, `${SITE}/players/`, 'website'), { page: 'players' });
+  return fillPage(template, renderToString(<PlayersIndex season={season} />), headTags(title, description, `${SITE}${seasonBase(season.rules.season)}/players/`, 'website'), { page: 'players', ...archived(season) });
 }
 
 export function raceHistoryHtml(template: string, season: Season, history: RaceHistory | null): string {
   const year = season.rules.season;
   const title = `Race over time: ${year} Race to the WTA Finals`;
   const description = `How the ${year} Race to the WTA Finals unfolded week by week: race points and positions from the WTA's published lists.`;
-  return fillPage(template, renderToString(<RaceHistoryPage season={season} history={history} />), headTags(title, description, `${SITE}/race-history/`, 'website'), { page: 'history', history });
+  return fillPage(template, renderToString(<RaceHistoryPage season={season} history={history} />), headTags(title, description, `${SITE}${seasonBase(year)}/race-history/`, 'website'), { page: 'history', history, ...archived(season) });
 }
 
-export function sitemapXml(season: Season): string {
-  const lastmod = season.meta.lastUpdated.slice(0, 10);
-  const urls = ['/', '/tournaments/', '/players/', '/race-history/', ...season.players.map((p) => `/players/${p.id}/`), ...season.tournaments.filter((t) => !t.id.startsWith('zp-')).map((t) => `/tournaments/${t.id}/`)];
+/** Every page of every season (the current one first), each dated from its own season's data. */
+export function sitemapXml(...seasons: Season[]): string {
+  const url = (path: string, lastmod: string, changefreq: string) =>
+    `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n  </url>`;
+  const urls = seasons.flatMap((season) => {
+    const base = seasonBase(season.rules.season);
+    const lastmod = season.meta.lastUpdated.slice(0, 10);
+    return [
+      ...['/', '/tournaments/', '/players/', '/race-history/', ...season.players.map((p) => `/players/${p.id}/`)].map((p) => base + p),
+      ...season.tournaments.filter((t) => !t.id.startsWith('zp-')).map((t) => `/tournaments/${t.id}/`),
+    ].map((p) => url(p, lastmod, base ? 'yearly' : 'daily'));
+  });
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url>\n    <loc>${SITE}${u}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>daily</changefreq>\n  </url>`).join('\n')}
+${urls.join('\n')}
 </urlset>
 `;
 }

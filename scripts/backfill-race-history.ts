@@ -1,11 +1,12 @@
-// One-off: fills data/race-history.json from the WTA's published race lists, week by week, from the start of the
-// 2026 race list (2025-11-17) to today. Safe to rerun: it rebuilds the file from the feeds.
-// Usage: npx tsx scripts/backfill-race-history.ts
+// Fills data/race-history.json from the WTA's published race lists, week by week, from a season's first list (the
+// Monday after the WTA Finals week: 2026-11-23 for 2027) to today. Safe to rerun: it rebuilds the file from the feeds.
+// Usage: npx tsx scripts/backfill-race-history.ts <first list's date>
 import { readData, writeHistory } from '../src/update/writeData';
 import { fetchRaceList } from '../src/update/feeds';
 import { appendWeek, emptyHistory } from '../src/update/history';
 
-const START = '2025-11-17';
+const START = process.argv[2];
+if (!/^\d{4}-\d{2}-\d{2}$/.test(START ?? '')) throw new Error("Give the date of the season's first race list, e.g. 2026-11-23");
 const raw = readData('data');
 let history = emptyHistory();
 const today = new Date().toISOString().slice(0, 10);

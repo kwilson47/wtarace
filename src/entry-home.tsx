@@ -20,7 +20,7 @@ const byName = <T,>(files: Record<string, { default: T }>): Record<string, T> =>
 function pageChances(): Record<string, number> | null {
   const embedded = document.getElementById('page-data');
   if (embedded) return (JSON.parse(embedded.textContent ?? '{}') as { chances?: Record<string, number> | null }).chances ?? null;
-  if (!import.meta.env.DEV) return null;
+  if (!import.meta.env.DEV || !season.rules.display.chances) return null;
   return simulateChances(season, byName(devMatches), byName(devDraws), { runs: DEV_RUNS, seed: SEED });
 }
 

@@ -8,7 +8,8 @@ test('picks update standings and survive a shared link', async ({ page, context 
   test.skip(await noTournamentsRemain(page), 'No tournaments remain to pick.');
   // The lowest-ranked players are usually eliminated, which the table hides by default; the choice
   // is remembered, so the shared page below shows them too.
-  await page.getByRole('checkbox', { name: 'Hide eliminated players' }).uncheck();
+  const hide = page.getByRole('checkbox', { name: 'Hide eliminated players' });
+  if (await hide.count()) await hide.uncheck(); // nobody is shown as eliminated early in a season
   const editor = page.getByRole('region', { name: 'Scenario editor' });
   await editor.getByRole('tab', { name: 'By player' }).click();
 
@@ -27,7 +28,9 @@ test('picks update standings and survive a shared link', async ({ page, context 
 
   const projected = page.getByTestId(`row-${chosen}`).getByTestId('projected');
   const before = await projected.textContent();
-  await editor.locator('.picks select').first().selectOption({ label: 'Winner' });
+  // The first event with a winner to pick (the United Cup goes by matches won instead).
+  const winnable = (e: typeof editor) => e.locator('.picks select').filter({ has: e.page().locator('option', { hasText: /^Winner$/ }) }).first();
+  await winnable(editor).selectOption({ label: 'Winner' });
   await expect(projected).not.toHaveText(before!);
   await expect(page).toHaveURL(/[?&]s=/);
   const after = await projected.textContent();
@@ -42,5 +45,5 @@ test('picks update standings and survive a shared link', async ({ page, context 
   const sharedEditor = shared.getByRole('region', { name: 'Scenario editor' });
   await sharedEditor.getByRole('tab', { name: 'By player' }).click();
   await sharedEditor.getByRole('combobox', { name: 'Player', exact: true }).selectOption(chosen!);
-  await expect(sharedEditor.locator('.picks select').first()).toHaveValue('W');
+  await expect(winnable(sharedEditor)).toHaveValue('W');
 });

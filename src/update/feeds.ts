@@ -35,10 +35,15 @@ export async function fetchRaceList(at?: string, get: GetJson = getJson, metric 
   return rows.sort((a, b) => a.ranking - b.ranking);
 }
 
+/** Entry lists come out about four weeks ahead (six for a Grand Slam), so later events' feeds are empty and aren't read. */
+const FEED_WINDOW_DAYS = 60;
+
+const addDays = (date: string, days: number) => new Date(Date.parse(`${date}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+
 /** Everything one update reads. Throws on any failed or malformed response, so the run changes nothing. */
-export async function fetchSnapshot(raw: SeasonInput, get: GetJson = getJson): Promise<FeedSnapshot> {
+export async function fetchSnapshot(raw: SeasonInput, get: GetJson = getJson, now: Date = new Date()): Promise<FeedSnapshot> {
   const fetchArray = async <T>(url: string, key: string) => arrayOf<T>(await get(url), key, url);
-  const race = await fetchArray<RaceRow>(`${API}/players/ranked?page=0&pageSize=100&type=rankSingles&sort=asc&metric=CHAMPSINGLES&name=`, 'content');
+  const race = await fetchRaceList(undefined, get);
   const real = raw.tournaments.filter((t) => t.wtaId !== undefined);
   const from = real.map((t) => t.startDate).sort()[0];
   const to = real.map((t) => t.endDate).sort().at(-1);
@@ -51,9 +56,18 @@ export async function fetchSnapshot(raw: SeasonInput, get: GetJson = getJson): P
   const eventPlayers: Record<string, EventPlayersFeed> = {};
   const eventMatches: Record<string, LiveMatch[]> = {};
   const eventDraws: Record<string, DrawFeed> = {};
-  for (const t of real.filter((x) => x.status !== 'completed')) {
+  const soon = addDays(now.toISOString().slice(0, 10), FEED_WINDOW_DAYS);
+  for (const t of real.filter((x) => x.status !== 'completed' && x.startDate <= soon)) {
     const base = `${API}/tournaments/${t.wtaId}/${t.startDate.slice(0, 4)}`;
-    const players = await get(`${base}/players`);
+    let players: unknown;
+    try {
+      players = await get(`${base}/players`);
+    } catch (error) {
+      // Some events (the Grand Slams) have no feeds at all until their entry list is out. Only a future event may.
+      const future = calendar.some((c) => c.tournamentGroup.id === t.wtaId && c.year === Number(t.startDate.slice(0, 4)) && c.status === 'future');
+      if (future && error instanceof Error && error.message.startsWith('HTTP 404 ')) continue;
+      throw error;
+    }
     if (!Array.isArray((players as EventPlayersFeed | null)?.events)) throw new Error(`Unexpected response from ${base}/players`);
     eventPlayers[String(t.wtaId)] = players as EventPlayersFeed;
     eventMatches[String(t.wtaId)] = await fetchArray<LiveMatch>(`${base}/matches`, 'matches');

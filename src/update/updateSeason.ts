@@ -1,6 +1,7 @@
 import { validateSeason } from '../data/validateSeason';
 import type { FeedSnapshot } from './feedTypes';
 import { newcomers } from './newcomers';
+import { isTeamEvent } from '../engine/lookup';
 import { type Ctx, type RawSeason } from './shared';
 import { creditFinished, finishedEvents } from './credit';
 import { updateEntries } from './entries';
@@ -46,7 +47,7 @@ export function playerFeedsNeeded(raw: RawSeason, snap: FeedSnapshot): number[] 
   const ids = newcomers(raw, snap).map((r) => r.player.id);
   const ctx: Ctx = { raw, snap, changes: [], notes: [], problems: [] };
   for (const t of finishedEvents(ctx)) {
-    for (const p of raw.players) if (p.wtaId !== undefined && p.results.some((r) => r.tournamentId === t.id)) ids.push(p.wtaId);
+    for (const p of raw.players) if (p.wtaId !== undefined && (isTeamEvent(t) || p.results.some((r) => r.tournamentId === t.id))) ids.push(p.wtaId);
   }
   return [...new Set(ids)];
 }

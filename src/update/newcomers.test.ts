@@ -44,4 +44,17 @@ describe('newcomers', () => {
     raw.tournaments.find((t) => t.id === 'live')!.status = 'upcoming';
     expect(newcomers(raw, snap, 3).map((r) => r.player.id)).toEqual([105]);
   });
+
+  it('early in the season, a tracked player with no points yet lets in everyone who has some', () => {
+    const { raw, snap } = withPlayer105(1);
+    snap.race = snap.race.filter((r) => r.player.id !== 3); // cat hasn't earned a point, so she isn't on the list
+    expect(newcomers(raw, snap, 2).map((r) => r.player.id)).toEqual([105]);
+  });
+
+  it('never reaches below the live top 100', () => {
+    const { raw, snap } = withPlayer105(1, 200);
+    snap.race = snap.race.filter((r) => r.player.id !== 3);
+    for (let i = 0; i < 100; i++) snap.race.push({ ranking: 10 + i, points: 500, tournamentsPlayed: 1, player: { id: 1000 + i, fullName: `P ${i}`, countryCode: 'FRA' } });
+    expect(newcomers(raw, snap, 2).map((r) => r.player.id)).not.toContain(105);
+  });
 });

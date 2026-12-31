@@ -1,0 +1,513 @@
+{
+  "drawSize": 32,
+  "players": [
+    {
+      "wtaId": 328818,
+      "name": "Janice Tjen",
+      "country": "ID",
+      "seed": 1,
+      "entry": null
+    },
+    {
+      "wtaId": 330053,
+      "name": "Katherine Hui",
+      "country": "US",
+      "seed": null,
+      "entry": "WC"
+    },
+    {
+      "wtaId": 320926,
+      "name": "Jil Teichmann",
+      "country": "CH",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 326512,
+      "name": "Joanna Garland",
+      "country": "TW",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 329199,
+      "name": "Oksana Selekhmeteva",
+      "country": "ES",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 334791,
+      "name": "Teodora Kostovic",
+      "country": "RS",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 324465,
+      "name": "Viktoria Morvayova",
+      "country": "SK",
+      "seed": null,
+      "entry": "LL"
+    },
+    {
+      "wtaId": 328897,
+      "name": "Polina Kudermetova",
+      "country": "UZ",
+      "seed": 6,
+      "entry": null
+    },
+    {
+      "wtaId": 325956,
+      "name": "Panna Udvardy",
+      "country": "HU",
+      "seed": 4,
+      "entry": null
+    },
+    {
+      "wtaId": 329408,
+      "name": "Robin Montgomery",
+      "country": "US",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 331852,
+      "name": "Jeline Vandromme",
+      "country": "BE",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 319183,
+      "name": "Kyoka Okamura",
+      "country": "JP",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 329627,
+      "name": "Linda Fruhvirtova",
+      "country": "CZ",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 325750,
+      "name": "Weronika Falkowska",
+      "country": "PL",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 334512,
+      "name": "Maaya Rajeshwaran Revathi",
+      "country": "IN",
+      "seed": null,
+      "entry": "WC"
+    },
+    {
+      "wtaId": 315806,
+      "name": "Katarzyna Kawa",
+      "country": "PL",
+      "seed": 8,
+      "entry": null
+    },
+    {
+      "wtaId": 326929,
+      "name": "Mananchaya Sawangkaew",
+      "country": "TH",
+      "seed": 5,
+      "entry": null
+    },
+    {
+      "wtaId": 324750,
+      "name": "Mai Hontama",
+      "country": "JP",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 325473,
+      "name": "Mei Yamaguchi",
+      "country": "JP",
+      "seed": null,
+      "entry": "LL"
+    },
+    {
+      "wtaId": 324203,
+      "name": "Zhibek Kulambayeva",
+      "country": "KZ",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 327241,
+      "name": "Moyuka Uchijima",
+      "country": "JP",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 320228,
+      "name": "Rebecca Sramkova",
+      "country": "SK",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 329250,
+      "name": "Aliona Falei",
+      "country": "BY",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 315130,
+      "name": "Magda Linette",
+      "country": "PL",
+      "seed": 3,
+      "entry": null
+    },
+    {
+      "wtaId": 327367,
+      "name": "Anastasia Zakharova",
+      "country": "RU",
+      "seed": 7,
+      "entry": null
+    },
+    {
+      "wtaId": 330466,
+      "name": "Polina Iatcenko",
+      "country": "RU",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 323802,
+      "name": "Jodie Burrage",
+      "country": "GB",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 333018,
+      "name": "Vaishnavi Adkar",
+      "country": "IN",
+      "seed": null,
+      "entry": "WC"
+    },
+    {
+      "wtaId": 331152,
+      "name": "Sahaja Yamalapalli",
+      "country": "IN",
+      "seed": null,
+      "entry": "WC"
+    },
+    {
+      "wtaId": 325771,
+      "name": "Simona Waltert",
+      "country": "CH",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 332888,
+      "name": "Rada Zolotareva",
+      "country": "RU",
+      "seed": null,
+      "entry": "LL"
+    },
+    {
+      "wtaId": 323149,
+      "name": "Lucrezia Stefanini",
+      "country": "IT",
+      "seed": 10,
+      "entry": null
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "a": 320926,
+      "b": 326512,
+      "winner": 326512,
+      "score": "6-3 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 329199,
+      "b": 334791,
+      "winner": 329199,
+      "score": "6-4 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 325956,
+      "b": 329408,
+      "winner": 329408,
+      "score": "6-4 1-6 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 331852,
+      "b": 319183,
+      "winner": 331852,
+      "score": "7-5 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 327367,
+      "b": 330466,
+      "winner": 327367,
+      "score": "7-6(3) 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 329627,
+      "b": 325750,
+      "winner": 325750,
+      "score": "7-6(3) 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 324465,
+      "b": 328897,
+      "winner": 328897,
+      "score": "6-3 4-6 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 328818,
+      "b": 330053,
+      "winner": 328818,
+      "score": "6-1 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 323802,
+      "b": 333018,
+      "winner": 333018,
+      "score": "3-6 6-3 7-5",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 327241,
+      "b": 320228,
+      "winner": 327241,
+      "score": "6-3 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 332888,
+      "b": 323149,
+      "winner": 323149,
+      "score": "6-2 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 329250,
+      "b": 315130,
+      "winner": 315130,
+      "score": "7-6(3) 5-7 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 334512,
+      "b": 315806,
+      "winner": 334512,
+      "score": "6-4 2-6 7-6(5)",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 326929,
+      "b": 324750,
+      "winner": 324750,
+      "score": "7-6(3) 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 325473,
+      "b": 324203,
+      "winner": 324203,
+      "score": "6-4 7-5",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 331152,
+      "b": 325771,
+      "winner": 325771,
+      "score": "6-4 3-6 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 329199,
+      "b": 328897,
+      "winner": 328897,
+      "score": "6-3 6-0",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 329408,
+      "b": 331852,
+      "winner": 329408,
+      "score": "6-4 3-6 7-5",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 328818,
+      "b": 326512,
+      "winner": 328818,
+      "score": "7-6(1) 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 325750,
+      "b": 334512,
+      "winner": 334512,
+      "score": "6-4 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 327241,
+      "b": 315130,
+      "winner": 315130,
+      "score": "7-6(5) 6-0",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 324750,
+      "b": 324203,
+      "winner": 324750,
+      "score": "4-6 6-4 7-5",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 325771,
+      "b": 323149,
+      "winner": 323149,
+      "score": "6-2 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 327367,
+      "b": 333018,
+      "winner": 327367,
+      "score": "6-3 6-0",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 328818,
+      "b": 328897,
+      "winner": 328818,
+      "score": "5-7 6-4 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 329408,
+      "b": 334512,
+      "winner": 329408,
+      "score": "6-3 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 324750,
+      "b": 315130,
+      "winner": 315130,
+      "score": "4-6 7-5 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 327367,
+      "b": 323149,
+      "winner": 327367,
+      "score": "6-2 5-2",
+      "outcome": "retired"
+    },
+    {
+      "round": 4,
+      "a": 328818,
+      "b": 329408,
+      "winner": 328818,
+      "score": "6-3 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 4,
+      "a": 315130,
+      "b": 327367,
+      "winner": 315130,
+      "score": "2-6 6-2 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 5,
+      "a": 328818,
+      "b": 315130,
+      "winner": 315130,
+      "score": "5-7 6-1 6-4",
+      "outcome": "played"
+    }
+  ],
+  "lines": [
+    328818,
+    330053,
+    320926,
+    326512,
+    329199,
+    334791,
+    324465,
+    328897,
+    325956,
+    329408,
+    331852,
+    319183,
+    329627,
+    325750,
+    334512,
+    315806,
+    326929,
+    324750,
+    325473,
+    324203,
+    327241,
+    320228,
+    329250,
+    315130,
+    327367,
+    330466,
+    323802,
+    333018,
+    331152,
+    325771,
+    332888,
+    323149
+  ]
+}

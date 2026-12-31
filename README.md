@@ -1,6 +1,6 @@
-# Race to the WTA Finals 2026 — projector
+# Race to the WTA Finals — projector
 
-A static site showing the 2026 Race to the WTA Finals (singles). Fans can project the final top 8 by picking results for the remaining tournaments. Scenarios are shared by URL.
+A static site showing the current Race to the WTA Finals (singles). Fans can project the final top 8 by picking results for the remaining tournaments. Scenarios are shared by URL.
 
 Design: `docs/superpowers/specs/2026-10-07-wta-finals-race-design.md`
 
@@ -26,6 +26,18 @@ The standings' **Chance** column is each player's chance of qualifying. It comes
 
 The code is in `src/sim/`. Its tests include a calibration check: on this season's matches, the ratings beat a coin flip, with a Brier score of about 0.20 against 0.25.
 
+## Seasons
+
+`data/` is the current season, at the site's root. Finished seasons are in `data/archive/<year>/`, each with its own rules, and are published under `/<year>/`: final standings, players, tournaments index and race chart. Tournament pages stay at `/tournaments/<id>/` in every season, because the ids have the year. `src/data/seasons.ts` lists the seasons.
+
+`rules.json` → `display` turns off what a season can't show yet: `certainty` (Q, Out, Max and each player's outlook) and `chances`. See `data/SOURCES.md` for when to turn them on.
+
+To start a season once the last one is over:
+1. Move everything in `data/` except `archive/` and `scenarios.json` to `data/archive/<year>/`.
+2. Update `src/data/seasons.ts`, and the year in `index.html` and `scripts/og-image.html` (then `node scripts/og-image.mjs`).
+3. Run `npx tsx scripts/start-season.ts --from <first day> --to <last day>`, then `npm run update`, then `npx tsx scripts/backfill-race-history.ts <first race list's date>`.
+4. Check `rules.json` against the new rulebook and record it in a new `data/SOURCES.md`.
+
 ## Updating the data
 
 The `Update data` workflow runs every hour. A small Cloudflare Worker (`trigger/`, setup in `trigger/README.md`) starts it at :07, because GitHub's own scheduler is best-effort; GitHub's schedule at :37 is the backup.
@@ -38,7 +50,8 @@ The `Update data` workflow runs every hour. A small Cloudflare Worker (`trigger/
 - crediting finished events once the WTA posts their points;
 - (Q and Out allow for zero-pointers a player could still pick up — withdrawing from a WTA 1000 or Grand Slam she hasn't played a match at, or missing the remaining WTA 500s she needs — because a zero-pointer can push a real result out and lower a total; projections don't assume them)
 - who was committed to each WTA 1000 and Grand Slam (ranking at its entry deadline): a committed player who isn't in the draw has an expected zero-pointer in projections, added to her results automatically once the WTA credits the event and her official event count confirms it;
-- new players entering the live race top 40 (race points plus points from events under way). Someone in only the live top 40 whose season doesn't reproduce yet is noted, not a block; anyone in the official top 40 must reproduce.
+- new players entering the live race top 40 (race points plus points from events under way). Someone in only the live top 40 whose season doesn't reproduce yet is noted, not a block; anyone in the official top 40 must reproduce. Early in a season, tracked players with no points yet let in everyone on the list, down to 100th;
+- the United Cup: it has no draw or match feed, so its results are added from the players' own match feeds once it's over and its points are posted.
 
 If every official total still reproduces and all checks pass, it commits (as `github-actions[bot]`, with one line per change) and deploys.
 

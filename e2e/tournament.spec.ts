@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import { noTournamentsRemain } from './helpers';
 
 test('a player page links to a tournament page, which links back to players', async ({ page }) => {
-  await page.goto('/players/iga-swiatek/');
+  await page.goto('/2026/players/iga-swiatek/');
   await page.getByRole('link', { name: 'Toronto' }).first().click();
   await expect(page).toHaveURL(/\/tournaments\/toronto-2026\/$/);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Toronto 2026');

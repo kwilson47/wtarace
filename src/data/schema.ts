@@ -40,6 +40,14 @@ export const rulesSchema = z.object({
     minEvents: z.object({ count: z.number().int().positive(), categories: categoryList }).nullable(),
   }),
   trackedPlayerCount: z.number().int().positive(),
+  /** The WTA 500 commitment for a player accepted into enough of them (R §II.A.2): the most it can be. */
+  wta500Requirement: z.number().int().nonnegative().default(6),
+  /**
+   * What the standings show. `certainty` is Q, Out, Max and each player's outlook: they need the season's final
+   * counting rules, and their search tries every combination of remaining weeks, so it only suits a season's last
+   * months. `chances` is the simulated Chance column, which needs published entry lists.
+   */
+  display: z.object({ certainty: z.boolean(), chances: z.boolean() }).default({ certainty: true, chances: true }),
 });
 
 export const tournamentSchema = z.object({

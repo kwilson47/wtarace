@@ -4,2937 +4,248 @@
     "wtaId": 324166,
     "name": "Elena Rybakina",
     "country": "KZ",
-    "officialRaceTotal": 8099,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "W",
-        "points": 2000
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "W",
-        "points": 2000
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "QF",
-        "points": 108
-      }
-    ],
-    "live": [],
-    "qualified": true
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "aryna-sabalenka",
     "wtaId": 320760,
     "name": "Aryna Sabalenka",
     "country": "BY",
-    "officialRaceTotal": 6485,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-3",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-4",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "F",
-        "points": 1300
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "F",
-        "points": 1300
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R32",
-        "points": 10
-      }
-    ],
-    "live": [],
-    "qualified": true
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "jessica-pegula",
     "wtaId": 316956,
     "name": "Jessica Pegula",
     "country": "US",
-    "officialRaceTotal": 5760,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R32",
-        "points": 10
-      }
-    ],
-    "live": [],
-    "qualified": true
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "mirra-andreeva",
     "wtaId": 331809,
     "name": "Mirra Andreeva",
     "country": "RU",
-    "officialRaceTotal": 6306,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "W",
-        "points": 2000
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "coco-gauff",
     "wtaId": 328560,
     "name": "Coco Gauff",
     "country": "US",
-    "officialRaceTotal": 5763,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-3",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "united-cup-2026",
-        "round": "UC3",
-        "points": 150
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "elina-svitolina",
     "wtaId": 316738,
     "name": "Elina Svitolina",
     "country": "UA",
-    "officialRaceTotal": 5121,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "auckland-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "QF",
-        "points": 215
-      }
-    ],
-    "live": [],
-    "qualified": true
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "karolina-muchova",
     "wtaId": 322191,
     "name": "Karolina Muchova",
     "country": "CZ",
-    "officialRaceTotal": 4665,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "F",
-        "points": 1300
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R16",
-        "points": 120
-      }
-    ],
-    "live": [],
-    "qualified": true
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "linda-noskova",
     "wtaId": 329668,
     "name": "Linda Noskova",
     "country": "CZ",
-    "officialRaceTotal": 4343,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "W",
-        "points": 2000
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "marta-kostyuk",
     "wtaId": 326482,
     "name": "Marta Kostyuk",
     "country": "UA",
-    "officialRaceTotal": 3910,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rouen-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "QF",
-        "points": 60
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R16",
-        "points": 1
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "iga-swiatek",
     "wtaId": 326408,
     "name": "Iga Swiatek",
     "country": "PL",
-    "officialRaceTotal": 4188,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "united-cup-2026",
-        "round": "UC3",
-        "points": 150
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "SF",
-        "points": 390
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "iva-jovic",
     "wtaId": 332285,
     "name": "Iva Jovic",
     "country": "US",
-    "officialRaceTotal": 2941,
-    "results": [
-      {
-        "tournamentId": "auckland-2026",
-        "round": "SF",
-        "points": 98
-      },
-      {
-        "tournamentId": "hobart-2026",
-        "round": "F",
-        "points": 163
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "austin-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "QF",
-        "points": 108
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "victoria-mboko",
     "wtaId": 331006,
     "name": "Victoria Mboko",
     "country": "CA",
-    "officialRaceTotal": 2143,
+    "officialRaceTotal": 0,
     "longTermInjury": {
       "from": "2026-06-08"
     },
-    "results": [
-      {
-        "tournamentId": "united-cup-2026",
-        "round": "UC1RR",
-        "points": 32
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "F",
-        "points": 650
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "results": [],
+    "live": []
   },
   {
     "id": "sorana-cirstea",
     "wtaId": 312469,
     "name": "Sorana Cirstea",
     "country": "RO",
-    "officialRaceTotal": 2386,
+    "officialRaceTotal": 54,
     "results": [
       {
-        "tournamentId": "brisbane-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "Q",
-        "points": 25
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "cluj-napoca-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "linz-2026",
+        "tournamentId": "hong-kong-2026",
         "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "rouen-2026",
-        "round": "SF",
-        "points": 98
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R32",
-        "points": 1
+        "points": 54
       }
     ],
-    "live": [],
-    "qualified": false
+    "live": []
   },
   {
     "id": "diana-shnaider",
     "wtaId": 330482,
     "name": "Diana Shnaider",
     "country": "RU",
-    "officialRaceTotal": 3238,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "SF",
-        "points": 780
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "W",
-        "points": 500
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "alexandra-eala",
     "wtaId": 330332,
     "name": "Alexandra Eala",
     "country": "PH",
-    "officialRaceTotal": 2224,
+    "officialRaceTotal": 163,
     "results": [
       {
-        "tournamentId": "auckland-2026",
-        "round": "SF",
-        "points": 98
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "QF",
-        "points": 108
+        "tournamentId": "hong-kong-2026",
+        "round": "F",
+        "points": 163
       }
     ],
-    "live": [],
-    "qualified": false
+    "live": []
   },
   {
     "id": "naomi-osaka",
     "wtaId": 319998,
     "name": "Naomi Osaka",
     "country": "JP",
-    "officialRaceTotal": 2315,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "united-cup-2026",
-        "round": "UC1RR",
-        "points": 32
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R16",
-        "points": 60
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "elise-mertens",
     "wtaId": 317964,
     "name": "Elise Mertens",
     "country": "BE",
-    "officialRaceTotal": 2540,
-    "results": [
-      {
-        "tournamentId": "united-cup-2026",
-        "round": "UC3",
-        "points": 150
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "s-hertogenbosch-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "QF",
-        "points": 60
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R16",
-        "points": 60
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "madison-keys",
     "wtaId": 316959,
     "name": "Madison Keys",
     "country": "US",
-    "officialRaceTotal": 1921,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "eastbourne-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "belinda-bencic",
     "wtaId": 319001,
     "name": "Belinda Bencic",
     "country": "CH",
-    "officialRaceTotal": 2168,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "united-cup-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R16",
-        "points": 60
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "anna-kalinskaya",
     "wtaId": 323942,
     "name": "Anna Kalinskaya",
     "country": "RU",
-    "officialRaceTotal": 1913,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 32
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "amanda-anisimova",
     "wtaId": 326384,
     "name": "Amanda Anisimova",
     "country": "US",
-    "officialRaceTotal": 1963,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "anastasia-potapova",
     "wtaId": 325601,
     "name": "Anastasia Potapova",
     "country": "AT",
-    "officialRaceTotal": 1814,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 32
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R32",
-        "points": 13
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "cluj-napoca-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "SF",
-        "points": 410
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R16",
-        "points": 150
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "s-hertogenbosch-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "emma-navarro",
     "wtaId": 325410,
     "name": "Emma Navarro",
     "country": "US",
-    "officialRaceTotal": 1794,
-    "results": [
-      {
-        "tournamentId": "auckland-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "s-hertogenbosch-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "F",
-        "points": 163
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "maja-chwalinska",
     "wtaId": 325639,
     "name": "Maja Chwalinska",
     "country": "PL",
-    "officialRaceTotal": 2755,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "auckland-2026",
-        "round": "Q2",
-        "points": 12
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "Q3",
-        "points": 30
-      },
-      {
-        "tournamentId": "cluj-napoca-2026",
-        "round": "QF",
-        "points": 72
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "F",
-        "points": 1340
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "W",
-        "points": 1000
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "marie-bouzkova",
     "wtaId": 320983,
     "name": "Marie Bouzkova",
     "country": "CZ",
-    "officialRaceTotal": 1959,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 32
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R16",
-        "points": 73
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "bogota-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "prague-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "SF",
-        "points": 195
-      }
-    ],
-    "live": [],
-    "qualified": false
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
   },
   {
     "id": "leylah-fernandez",
     "wtaId": 326735,
     "name": "Leylah Fernandez",
     "country": "CA",
-    "officialRaceTotal": 2201,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "F",
-        "points": 325
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -2942,124 +253,8 @@
     "wtaId": 330375,
     "name": "Sara Bejlek",
     "country": "CZ",
-    "officialRaceTotal": 1614,
-    "results": [
-      {
-        "tournamentId": "auckland-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "W",
-        "points": 525
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "s-hertogenbosch-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "eastbourne-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "athens-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "prague-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "QF",
-        "points": 108
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -3067,119 +262,8 @@
     "wtaId": 319939,
     "name": "Jelena Ostapenko",
     "country": "LV",
-    "officialRaceTotal": 1916,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "eastbourne-2026",
-        "round": "SF",
-        "points": 98
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "seoul-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R32",
-        "points": 1
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -3187,122 +271,12 @@
     "wtaId": 318312,
     "name": "Maria Sakkari",
     "country": "GR",
-    "officialRaceTotal": 1682,
+    "officialRaceTotal": 98,
     "results": [
       {
-        "tournamentId": "united-cup-2026",
-        "round": "UC2RR",
-        "points": 90
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "doha-2026",
+        "tournamentId": "hong-kong-2026",
         "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "athens-2026",
-        "round": "F",
-        "points": 163
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R32",
-        "points": 1
+        "points": 98
       }
     ],
     "live": []
@@ -3312,124 +286,8 @@
     "wtaId": 327077,
     "name": "Diane Parry",
     "country": "FR",
-    "officialRaceTotal": 1378,
-    "results": [
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "ostrava-2026",
-        "round": "SF",
-        "points": 98
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "Q1",
-        "points": 1
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 65
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "Q2",
-        "points": 20
-      },
-      {
-        "tournamentId": "rouen-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R16",
-        "points": 85
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "Q2",
-        "points": 13
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "prague-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R32",
-        "points": 1
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -3437,114 +295,8 @@
     "wtaId": 319280,
     "name": "Jasmine Paolini",
     "country": "IT",
-    "officialRaceTotal": 1512,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "united-cup-2026",
-        "round": "UC1RR",
-        "points": 32
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "eastbourne-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "QF",
-        "points": 430
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R32",
-        "points": 1
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -3552,124 +304,8 @@
     "wtaId": 327573,
     "name": "Peyton Stearns",
     "country": "US",
-    "officialRaceTotal": 1316,
-    "results": [
-      {
-        "tournamentId": "auckland-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "hobart-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 85
-      },
-      {
-        "tournamentId": "austin-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "eastbourne-2026",
-        "round": "Q2",
-        "points": 12
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "memphis-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "osaka-2026",
-        "round": "R32",
-        "points": 1
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -3677,144 +313,8 @@
     "wtaId": 326096,
     "name": "Ann Li",
     "country": "US",
-    "officialRaceTotal": 1681,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R64",
-        "points": 1
-      },
-      {
-        "tournamentId": "hobart-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "rouen-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "athens-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "osaka-2026",
-        "round": "SF",
-        "points": 98
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R32",
-        "points": 1
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -3822,127 +322,12 @@
     "wtaId": 326376,
     "name": "Xinyu Wang",
     "country": "CN",
-    "officialRaceTotal": 1288,
+    "officialRaceTotal": 30,
     "results": [
       {
-        "tournamentId": "auckland-2026",
-        "round": "F",
-        "points": 163
-      },
-      {
-        "tournamentId": "hobart-2026",
+        "tournamentId": "hong-kong-2026",
         "round": "R16",
         "points": 30
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R16",
-        "points": 240
-      },
-      {
-        "tournamentId": "cluj-napoca-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "austin-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rouen-2026",
-        "round": "R16",
-        "points": 48
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R32",
-        "points": 1
       }
     ],
     "live": []
@@ -3952,144 +337,8 @@
     "wtaId": 319007,
     "name": "Ekaterina Alexandrova",
     "country": "RU",
-    "officialRaceTotal": 1641,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 10
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "s-hertogenbosch-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "memphis-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R16",
-        "points": 60
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -4097,124 +346,8 @@
     "wtaId": 321158,
     "name": "Cristina Bucsa",
     "country": "ES",
-    "officialRaceTotal": 1137,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 32
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "W",
-        "points": 500
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "ningbo-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R16",
-        "points": 60
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -4222,129 +355,8 @@
     "wtaId": 320728,
     "name": "Kimberly Birrell",
     "country": "AU",
-    "officialRaceTotal": 1101,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 32
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "Q2",
-        "points": 20
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R32",
-        "points": 95
-      },
-      {
-        "tournamentId": "austin-2026",
-        "round": "SF",
-        "points": 98
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R128",
-        "points": 30
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "s-hertogenbosch-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "R32",
-        "points": 12
-      },
-      {
-        "tournamentId": "eastbourne-2026",
-        "round": "R16",
-        "points": 48
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "memphis-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "seoul-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R16",
-        "points": 13
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -4352,104 +364,8 @@
     "wtaId": 330364,
     "name": "Nikola Bartunkova",
     "country": "CZ",
-    "officialRaceTotal": 1631,
-    "results": [
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 170
-      },
-      {
-        "tournamentId": "ostrava-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "austin-2026",
-        "round": "R16",
-        "points": 48
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "Q2",
-        "points": 20
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "Q2",
-        "points": 20
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "Q2",
-        "points": 20
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R16",
-        "points": 140
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "s-hertogenbosch-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "prague-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R32",
-        "points": 1
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -4457,82 +373,11 @@
     "wtaId": 327101,
     "name": "Hailey Baptiste",
     "country": "US",
-    "officialRaceTotal": 1153,
+    "officialRaceTotal": 0,
     "longTermInjury": {
       "from": "2026-05-24"
     },
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "R64",
-        "points": 1
-      },
-      {
-        "tournamentId": "hobart-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 20
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "QF",
-        "points": 215
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "rouen-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "SF",
-        "points": 390
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
+    "results": [],
     "live": []
   },
   {
@@ -4540,144 +385,8 @@
     "wtaId": 322222,
     "name": "Liudmila Samsonova",
     "country": "RU",
-    "officialRaceTotal": 1234,
-    "results": [
-      {
-        "tournamentId": "brisbane-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "abu-dhabi-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "R16",
-        "points": 1
-      },
-      {
-        "tournamentId": "stuttgart-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R32",
-        "points": 130
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "osaka-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "Q1",
-        "points": 1
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -4685,104 +394,8 @@
     "wtaId": 328120,
     "name": "Qinwen Zheng",
     "country": "CN",
-    "officialRaceTotal": 2017,
-    "results": [
-      {
-        "tournamentId": "zp-wta500-1",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "zp-wta500-2",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "ZP",
-        "points": 0
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "R16",
-        "points": 30
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R16",
-        "points": 60
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "athens-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "QF",
-        "points": 470
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "W",
-        "points": 1000
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "ZP",
-        "points": 0
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -4790,109 +403,8 @@
     "wtaId": 318516,
     "name": "Donna Vekic",
     "country": "HR",
-    "officialRaceTotal": 1107,
-    "results": [
-      {
-        "tournamentId": "auckland-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "Q2",
-        "points": 20
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "R32",
-        "points": 57
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "SF",
-        "points": 220
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "W",
-        "points": 513
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "monterrey-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -4900,117 +412,12 @@
     "wtaId": 329393,
     "name": "Talia Gibson",
     "country": "AU",
-    "officialRaceTotal": 1171,
+    "officialRaceTotal": 30,
     "results": [
       {
-        "tournamentId": "brisbane-2026",
-        "round": "R64",
-        "points": 1
-      },
-      {
-        "tournamentId": "hobart-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "QF",
-        "points": 245
-      },
-      {
-        "tournamentId": "miami-2026",
+        "tournamentId": "hong-kong-2026",
         "round": "R16",
-        "points": 150
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 25
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "Q1",
-        "points": 1
-      },
-      {
-        "tournamentId": "nottingham-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "eastbourne-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "memphis-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "singapore-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "Q1",
-        "points": 2
-      },
-      {
-        "tournamentId": "osaka-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "tokyo-2026",
-        "round": "R16",
-        "points": 60
+        "points": 30
       }
     ],
     "live": []
@@ -5020,109 +427,8 @@
     "wtaId": 320301,
     "name": "Katerina Siniakova",
     "country": "CZ",
-    "officialRaceTotal": 1143,
-    "results": [
-      {
-        "tournamentId": "adelaide-2026",
-        "round": "R16",
-        "points": 73
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R16",
-        "points": 120
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "strasbourg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R16",
-        "points": 85
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "osaka-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "guangzhou-2026",
-        "round": "R16",
-        "points": 30
-      }
-    ],
+    "officialRaceTotal": 0,
+    "results": [],
     "live": []
   },
   {
@@ -5130,112 +436,12 @@
     "wtaId": 319125,
     "name": "Katie Boulter",
     "country": "GB",
-    "officialRaceTotal": 1115,
+    "officialRaceTotal": 30,
     "results": [
       {
-        "tournamentId": "auckland-2026",
+        "tournamentId": "hong-kong-2026",
         "round": "R16",
         "points": 30
-      },
-      {
-        "tournamentId": "australian-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "ostrava-2026",
-        "round": "W",
-        "points": 250
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "Q2",
-        "points": 20
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R32",
-        "points": 65
-      },
-      {
-        "tournamentId": "linz-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "rouen-2026",
-        "round": "QF",
-        "points": 54
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "queens-2026",
-        "round": "SF",
-        "points": 195
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "washington-dc-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "toronto-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "cincinnati-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "us-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "wuhan-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "osaka-2026",
-        "round": "SF",
-        "points": 98
       }
     ],
     "live": []
@@ -5245,127 +451,546 @@
     "wtaId": 320277,
     "name": "Magdalena Frech",
     "country": "PL",
-    "officialRaceTotal": 1110,
+    "officialRaceTotal": 0,
+    "results": [],
+    "live": []
+  },
+  {
+    "id": "magda-linette",
+    "wtaId": 315130,
+    "name": "Magda Linette",
+    "country": "PL",
+    "officialRaceTotal": 250,
     "results": [
       {
-        "tournamentId": "brisbane-2026",
-        "round": "R32",
-        "points": 32
-      },
+        "tournamentId": "chennai-2026",
+        "round": "W",
+        "points": 250
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "claire-liu",
+    "wtaId": 323966,
+    "name": "Claire Liu",
+    "country": "US",
+    "officialRaceTotal": 250,
+    "results": [
       {
-        "tournamentId": "hobart-2026",
+        "tournamentId": "hong-kong-2026",
+        "round": "W",
+        "points": 250
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "janice-tjen",
+    "wtaId": 328818,
+    "name": "Janice Tjen",
+    "country": "ID",
+    "officialRaceTotal": 163,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "F",
+        "points": 163
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "alexandra-shubladze",
+    "wtaId": 332168,
+    "name": "Alexandra Shubladze",
+    "country": "RU",
+    "officialRaceTotal": 116,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "SF",
+        "points": 116
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "anastasia-zakharova",
+    "wtaId": 327367,
+    "name": "Anastasia Zakharova",
+    "country": "RU",
+    "officialRaceTotal": 98,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "SF",
+        "points": 98
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "robin-montgomery",
+    "wtaId": 329408,
+    "name": "Robin Montgomery",
+    "country": "US",
+    "officialRaceTotal": 98,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "SF",
+        "points": 98
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "aliaksandra-sasnovich",
+    "wtaId": 317790,
+    "name": "Aliaksandra Sasnovich",
+    "country": "BY",
+    "officialRaceTotal": 72,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "QF",
+        "points": 72
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "zeynep-sonmez",
+    "wtaId": 326907,
+    "name": "Zeynep Sonmez",
+    "country": "TR",
+    "officialRaceTotal": 54,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "QF",
+        "points": 54
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "antonia-ruzic",
+    "wtaId": 329505,
+    "name": "Antonia Ruzic",
+    "country": "HR",
+    "officialRaceTotal": 54,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "QF",
+        "points": 54
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "lucrezia-stefanini",
+    "wtaId": 323149,
+    "name": "Lucrezia Stefanini",
+    "country": "IT",
+    "officialRaceTotal": 54,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "QF",
+        "points": 54
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "polina-kudermetova",
+    "wtaId": 328897,
+    "name": "Polina Kudermetova",
+    "country": "UZ",
+    "officialRaceTotal": 54,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "QF",
+        "points": 54
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "mai-hontama",
+    "wtaId": 324750,
+    "name": "Mai Hontama",
+    "country": "JP",
+    "officialRaceTotal": 54,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "QF",
+        "points": 54
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "maaya-rajeshwaran-revathi",
+    "wtaId": 334512,
+    "name": "Maaya Rajeshwaran Revathi",
+    "country": "IN",
+    "officialRaceTotal": 54,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "QF",
+        "points": 54
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "zhibek-kulambayeva",
+    "wtaId": 324203,
+    "name": "Zhibek Kulambayeva",
+    "country": "KZ",
+    "officialRaceTotal": 48,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R16",
+        "points": 48
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "weronika-falkowska",
+    "wtaId": 325750,
+    "name": "Weronika Falkowska",
+    "country": "PL",
+    "officialRaceTotal": 48,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R16",
+        "points": 48
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "elena-pridankina",
+    "wtaId": 330905,
+    "name": "Elena Pridankina",
+    "country": "RU",
+    "officialRaceTotal": 42,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "R16",
+        "points": 42
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "mika-stojsavljevic",
+    "wtaId": 333132,
+    "name": "Mika Stojsavljevic",
+    "country": "GB",
+    "officialRaceTotal": 42,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "R16",
+        "points": 42
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "tereza-valentova",
+    "wtaId": 330808,
+    "name": "Tereza Valentova",
+    "country": "CZ",
+    "officialRaceTotal": 30,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
         "round": "R16",
         "points": 30
-      },
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "oksana-selekhmeteva",
+    "wtaId": 329199,
+    "name": "Oksana Selekhmeteva",
+    "country": "ES",
+    "officialRaceTotal": 30,
+    "results": [
       {
-        "tournamentId": "australian-open-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "doha-2026",
-        "round": "R32",
-        "points": 85
-      },
-      {
-        "tournamentId": "dubai-2026",
-        "round": "R64",
-        "points": 20
-      },
-      {
-        "tournamentId": "merida-2026",
-        "round": "F",
-        "points": 325
-      },
-      {
-        "tournamentId": "indian-wells-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "miami-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "charleston-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "madrid-2026",
-        "round": "R64",
-        "points": 10
-      },
-      {
-        "tournamentId": "rome-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "strasbourg-2026",
+        "tournamentId": "chennai-2026",
         "round": "R16",
-        "points": 60
-      },
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "maya-joint",
+    "wtaId": 330544,
+    "name": "Maya Joint",
+    "country": "AU",
+    "officialRaceTotal": 30,
+    "results": [
       {
-        "tournamentId": "roland-garros-2026",
-        "round": "R64",
-        "points": 70
-      },
-      {
-        "tournamentId": "berlin-2026",
-        "round": "R32",
-        "points": 13
-      },
-      {
-        "tournamentId": "bad-homburg-2026",
-        "round": "R32",
-        "points": 1
-      },
-      {
-        "tournamentId": "wimbledon-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "washington-dc-2026",
+        "tournamentId": "hong-kong-2026",
         "round": "R16",
-        "points": 60
-      },
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "moyuka-uchijima",
+    "wtaId": 327241,
+    "name": "Moyuka Uchijima",
+    "country": "JP",
+    "officialRaceTotal": 30,
+    "results": [
       {
-        "tournamentId": "toronto-2026",
-        "round": "R64",
-        "points": 35
-      },
+        "tournamentId": "chennai-2026",
+        "round": "R16",
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "simona-waltert",
+    "wtaId": 325771,
+    "name": "Simona Waltert",
+    "country": "CH",
+    "officialRaceTotal": 30,
+    "results": [
       {
-        "tournamentId": "cincinnati-2026",
+        "tournamentId": "chennai-2026",
+        "round": "R16",
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "mary-stoiana",
+    "wtaId": 330265,
+    "name": "Mary Stoiana",
+    "country": "US",
+    "officialRaceTotal": 30,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "R16",
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "joanna-garland",
+    "wtaId": 326512,
+    "name": "Joanna Garland",
+    "country": "TW",
+    "officialRaceTotal": 30,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R16",
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "jeline-vandromme",
+    "wtaId": 331852,
+    "name": "Jeline Vandromme",
+    "country": "BE",
+    "officialRaceTotal": 30,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R16",
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "vaishnavi-adkar",
+    "wtaId": 333018,
+    "name": "Vaishnavi Adkar",
+    "country": "IN",
+    "officialRaceTotal": 30,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R16",
+        "points": 30
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "himeno-sakatsume",
+    "wtaId": 326568,
+    "name": "Himeno Sakatsume",
+    "country": "JP",
+    "officialRaceTotal": 18,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
         "round": "R32",
-        "points": 65
-      },
+        "points": 18
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "tatiana-prozorova",
+    "wtaId": 330723,
+    "name": "Tatiana Prozorova",
+    "country": "RU",
+    "officialRaceTotal": 18,
+    "results": [
       {
-        "tournamentId": "us-open-2026",
-        "round": "R128",
-        "points": 10
-      },
-      {
-        "tournamentId": "guadalajara-2026",
-        "round": "QF",
-        "points": 108
-      },
-      {
-        "tournamentId": "beijing-2026",
-        "round": "R64",
-        "points": 35
-      },
-      {
-        "tournamentId": "wuhan-2026",
+        "tournamentId": "hong-kong-2026",
         "round": "R32",
-        "points": 85
-      },
+        "points": 18
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "aliona-falei",
+    "wtaId": 329250,
+    "name": "Aliona Falei",
+    "country": "BY",
+    "officialRaceTotal": 18,
+    "results": [
       {
-        "tournamentId": "ningbo-2026",
-        "round": "Q1",
-        "points": 1
+        "tournamentId": "chennai-2026",
+        "round": "R32",
+        "points": 18
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "kyoka-okamura",
+    "wtaId": 319183,
+    "name": "Kyoka Okamura",
+    "country": "JP",
+    "officialRaceTotal": 18,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R32",
+        "points": 18
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "emerson-jones",
+    "wtaId": 333111,
+    "name": "Emerson Jones",
+    "country": "AU",
+    "officialRaceTotal": 12,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "R32",
+        "points": 12
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "carol-young-suh-lee",
+    "wtaId": 329383,
+    "name": "Carol Young Suh Lee",
+    "country": "US",
+    "officialRaceTotal": 12,
+    "results": [
+      {
+        "tournamentId": "hong-kong-2026",
+        "round": "R32",
+        "points": 12
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "viktoria-morvayova",
+    "wtaId": 324465,
+    "name": "Viktoria Morvayova",
+    "country": "SK",
+    "officialRaceTotal": 12,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R32",
+        "points": 12
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "mei-yamaguchi",
+    "wtaId": 325473,
+    "name": "Mei Yamaguchi",
+    "country": "JP",
+    "officialRaceTotal": 12,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R32",
+        "points": 12
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "momoko-kobori",
+    "wtaId": 324125,
+    "name": "Momoko Kobori",
+    "country": "JP",
+    "officialRaceTotal": 12,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "Q2",
+        "points": 12
+      }
+    ],
+    "live": []
+  },
+  {
+    "id": "rada-zolotareva",
+    "wtaId": 332888,
+    "name": "Rada Zolotareva",
+    "country": "RU",
+    "officialRaceTotal": 12,
+    "results": [
+      {
+        "tournamentId": "chennai-2026",
+        "round": "R32",
+        "points": 12
       }
     ],
     "live": []

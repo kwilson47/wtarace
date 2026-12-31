@@ -2,7 +2,8 @@ import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { App } from './App';
-import { bracketSeason, season } from '../test/fixtures';
+import { parseOrThrow } from '../data/schema';
+import { bracketSeason, rawSeason, season } from '../test/fixtures';
 
 const projected = (id: string) => within(screen.getByTestId(`row-${id}`)).getByTestId('projected');
 const delta = (id: string) => within(screen.getByTestId(`row-${id}`)).getByTestId('delta');
@@ -164,5 +165,16 @@ describe('App', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Reset' }));
     expect(projected('ana')).toHaveTextContent('1,160');
     expect(window.location.search).toBe('');
+  });
+
+  it('early in a season, leaves out Q, Out, Max, chances and outlooks, and says why', async () => {
+    const raw = rawSeason();
+    raw.rules.display = { certainty: false, chances: false };
+    render(<App season={parseOrThrow(raw)} />);
+    expect(screen.queryByRole('columnheader', { name: 'Max' })).toBeNull();
+    expect(screen.queryByTitle(/Can't reach a qualifying place/)).toBeNull();
+    expect(screen.getByText(/will appear later in\s+the season/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('tab', { name: 'By player' }));
+    expect(screen.queryByRole('region', { name: 'Chances' })).toBeNull();
   });
 });

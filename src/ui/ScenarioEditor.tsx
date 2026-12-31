@@ -115,10 +115,14 @@ function ByTournament({ tournaments, players: everyone, ...rest }: PanelProps) {
   );
 }
 
+/** Mounted only when shown, so its search doesn't run otherwise. */
+function Outlook({ player, players, season, onLoad }: { player: Player; players: Player[]; season: Season; onLoad: (scenario: Scenario) => void }) {
+  return <PlayerOutlook player={player} outlook={useOutlook(season, player.id)} players={players} season={season} onLoad={onLoad} />;
+}
+
 function ByPlayer({ season, onLoad, initialId, tournaments, players, ...rest }: PanelProps & { season: Season; onLoad: (scenario: Scenario) => void; initialId?: string }) {
   const [id, setId] = useState(initialId ?? players[0]?.id ?? '');
   const player = players.find((p) => p.id === id) ?? players[0];
-  const outlook = useOutlook(season, player?.id ?? '');
   if (!player) return null;
   return (
     <div role="tabpanel">
@@ -128,7 +132,7 @@ function ByPlayer({ season, onLoad, initialId, tournaments, players, ...rest }: 
           {players.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
         </select>
       </label>
-      <PlayerOutlook player={player} outlook={outlook} players={players} season={season} onLoad={onLoad} />
+      {season.rules.display.certainty && <Outlook player={player} players={players} season={season} onLoad={onLoad} />}
       <ClearButton
         label={`Clear ${player.name}'s picks`}
         picks={tournaments.map((t) => ({ playerId: player.id, tournamentId: t.id }))}

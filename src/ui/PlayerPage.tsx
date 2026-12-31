@@ -1,9 +1,11 @@
 import type { Season } from '../data/schema';
+import { seasonBase } from '../data/seasons';
 import { projectStandings } from '../engine/standings';
 import { roundLabel, type MatchRecord } from '../season/matchSchema';
 import { levelLabel, seasonSummary, type Split, type TournamentBlock } from '../season/seasonSummary';
 import { flagEmoji, formatPoints } from './format';
 import { UpdatedTime } from './UpdatedTime';
+import { SeasonPicker } from './SeasonPicker';
 import { SiteNav } from './SiteNav';
 import { PALETTE, RaceChart } from './RaceChart';
 
@@ -18,7 +20,7 @@ function Opponent({ m, season }: { m: MatchRecord; season: Season }) {
   return (
     <>
       {m.opponent.country && <span aria-hidden="true">{flagEmoji(m.opponent.country)} </span>}
-      {tracked ? <a href={`/players/${tracked.id}/`}>{m.opponent.name}</a> : m.opponent.name}
+      {tracked ? <a href={`${seasonBase(season.rules.season)}/players/${tracked.id}/`}>{m.opponent.name}</a> : m.opponent.name}
       {tag}
     </>
   );
@@ -58,6 +60,8 @@ interface Props {
   matches: MatchRecord[] | null;
   /** Her race position and points on each published week, with the 8th-place points; null if there's no history. */
   history?: PlayerHistory | null;
+  /** The seasons she has a page in, newest first. */
+  seasons?: readonly number[];
 }
 
 export interface PlayerHistory {
@@ -67,10 +71,11 @@ export interface PlayerHistory {
 }
 
 /** A player's season: her record, splits and every tournament, round by round. */
-export function PlayerPage({ season, playerId, matches, history = null }: Props) {
+export function PlayerPage({ season, playerId, matches, history = null, seasons = [] }: Props) {
   const { players, tournaments, rules } = season;
   const player = players.find((p) => p.id === playerId)!;
-  const rank = projectStandings(players, {}, tournaments, rules).find((r) => r.playerId === playerId)!.currentRank;
+  const base = seasonBase(rules.season);
+  const standing = projectStandings(players, {}, tournaments, rules).find((r) => r.playerId === playerId)!;
   const summary = matches ? seasonSummary(matches, season.meta.lastUpdated.slice(0, 10)) : null;
   const line = summary
     ? [
@@ -89,24 +94,30 @@ export function PlayerPage({ season, playerId, matches, history = null }: Props)
         series={[{ id: player.id, name: player.name, color: PALETTE[0]!, values: history.weeks.map((w) => (w ? w[1] : null)), weeks: history.weeks }]}
         reference={{ label: '8th place', values: history.eighth }}
       />
-      <p className="explore"><a href={`/race-history/?p=${player.id}`}>Compare with others →</a></p>
+      <p className="explore"><a href={`${base}/race-history/?p=${player.id}`}>Compare with others →</a></p>
     </section>
   );
   return (
     <div className="app player-page">
-      <SiteNav current="players" />
+      <SiteNav current="players" base={base} />
       <header className="header">
         <h1>
           <span aria-hidden="true">{flagEmoji(player.country)}</span> {player.name}
         </h1>
         <p className="player-status">
           {`${line} · `}
-          <a href="/">{`Race #${rank}`}</a>
+          <a href={`${base}/`}>{standing.currentTotal > 0 ? `Race #${standing.currentRank}` : 'No race points yet'}</a>
         </p>
+        <SeasonPicker season={rules.season} path={`/players/${player.id}/`} seasons={seasons} />
         <UpdatedTime iso={season.meta.lastUpdated} />
       </header>
       <main>
-        {summary ? (
+        {matches?.length === 0 ? (
+          <>
+            <p>{`No matches yet in the ${rules.season} race.`}</p>
+            {raceSection}
+          </>
+        ) : summary ? (
           <>
             <section className="season-summary" aria-label="Season summary">
               <h2>Season summary</h2>
@@ -128,10 +139,12 @@ export function PlayerPage({ season, playerId, matches, history = null }: Props)
             {raceSection}
           </>
         )}
-        <p className="note">The season follows the Race to the WTA Finals year, so it starts with events in late October 2025.</p>
-        <p className="explore">
-          <a href={`/?player=${player.id}`}>{`Explore scenarios for ${player.name}`}</a>
-        </p>
+        <p className="note">The season follows the Race to the WTA Finals year, so it includes events from the end of the season before.</p>
+        {base === '' && (
+          <p className="explore">
+            <a href={`/?player=${player.id}`}>{`Explore scenarios for ${player.name}`}</a>
+          </p>
+        )}
       </main>
     </div>
   );

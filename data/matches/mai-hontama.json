@@ -1,0 +1,80 @@
+[
+  {
+    "tournamentId": 1148,
+    "year": 2026,
+    "tournament": "Chennai",
+    "level": "WTA 250",
+    "team": false,
+    "surface": "Hard",
+    "indoor": false,
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-08",
+    "qualifying": false,
+    "round": 1,
+    "roundName": "R32",
+    "opponent": {
+      "id": 326929,
+      "name": "Mananchaya Sawangkaew",
+      "country": "TH",
+      "seed": 5,
+      "entry": null,
+      "rank": 77
+    },
+    "won": true,
+    "score": "7-6(3) 6-2",
+    "outcome": "played",
+    "points": 54
+  },
+  {
+    "tournamentId": 1148,
+    "year": 2026,
+    "tournament": "Chennai",
+    "level": "WTA 250",
+    "team": false,
+    "surface": "Hard",
+    "indoor": false,
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-08",
+    "qualifying": false,
+    "round": 2,
+    "roundName": "R16",
+    "opponent": {
+      "id": 324203,
+      "name": "Zhibek Kulambayeva",
+      "country": "KZ",
+      "seed": null,
+      "entry": "Q",
+      "rank": 473
+    },
+    "won": true,
+    "score": "4-6 6-4 7-5",
+    "outcome": "played",
+    "points": 54
+  },
+  {
+    "tournamentId": 1148,
+    "year": 2026,
+    "tournament": "Chennai",
+    "level": "WTA 250",
+    "team": false,
+    "surface": "Hard",
+    "indoor": false,
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-08",
+    "qualifying": false,
+    "round": 3,
+    "roundName": "Q",
+    "opponent": {
+      "id": 315130,
+      "name": "Magda Linette",
+      "country": "PL",
+      "seed": 3,
+      "entry": null,
+      "rank": 68
+    },
+    "won": false,
+    "score": "4-6 7-5 6-4",
+    "outcome": "played",
+    "points": 54
+  }
+]

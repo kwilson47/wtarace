@@ -50,9 +50,11 @@ interface Props {
   breakdownOf?: (playerId: string) => Breakdown;
   /** Each player's simulated chance of qualifying, from actual results (independent of the visitor's picks). */
   chances?: Readonly<Record<string, number>>;
+  /** False leaves out Max and explains why Q and Out aren't shown yet. */
+  certainty?: boolean;
 }
 
-export function StandingsTable({ rows, eliminated = NONE, clinched = NONE, maxPoints = NO_MAX, breakdownOf, chances }: Props) {
+export function StandingsTable({ rows, eliminated = NONE, clinched = NONE, maxPoints = NO_MAX, breakdownOf, chances, certainty = true }: Props) {
   const classes = rowClasses(rows, eliminated);
   const [expanded, setExpanded] = useState<ReadonlySet<string>>(NONE);
   const [hideOut, setHideOut] = usePersistentFlag('hideEliminated', true);
@@ -94,7 +96,7 @@ export function StandingsTable({ rows, eliminated = NONE, clinched = NONE, maxPo
           <th scope="col" className="narrow num">Points</th>
           <th scope="col" className="num">+/−</th>
           <th scope="col"><span className="visually-hidden">Rank change</span></th>
-          <th scope="col" className="wide num max" title={MAX_TITLE}>Max</th>
+          {certainty && <th scope="col" className="wide num max" title={MAX_TITLE}>Max</th>}
           {chances && <th scope="col" className="wide num chance" title={CHANCE_TITLE}>Chance</th>}
         </tr>
       </thead>
@@ -124,14 +126,16 @@ export function StandingsTable({ rows, eliminated = NONE, clinched = NONE, maxPo
             <td className="narrow num">{`${formatPoints(r.currentTotal)} → ${formatPoints(r.projectedTotal)}`}</td>
             <td className="num" data-testid="delta">{formatDelta(r.delta)}</td>
             <td><RankChange change={r.rankChange} /></td>
-            <td className="wide num max" data-testid="max">
-              {maxPoints.has(r.playerId) ? formatPoints(maxPoints.get(r.playerId)!) : ''}
-            </td>
+            {certainty && (
+              <td className="wide num max" data-testid="max">
+                {maxPoints.has(r.playerId) ? formatPoints(maxPoints.get(r.playerId)!) : ''}
+              </td>
+            )}
             {chances && <td className="wide num chance" data-testid="chance">{chanceOf(r)}</td>}
           </tr>
           {breakdownOf && expanded.has(r.playerId) && (
             <tr className="breakdown-row">
-              <td colSpan={chances ? 9 : 8}>
+              <td colSpan={7 + Number(certainty) + Number(!!chances)}>
                 {chances && <p className="chance-line">{chanceLine(r)}</p>}
                 <ResultsBreakdown name={r.name} breakdown={breakdownOf(r.playerId)} profileHref={`/players/${r.playerId}/`} />
               </td>
@@ -141,12 +145,19 @@ export function StandingsTable({ rows, eliminated = NONE, clinched = NONE, maxPo
         ))}
       </tbody>
     </table>
-    <p className="legend">
+    {!certainty && (
+      <p className="legend">
+        GS = Grand Slam champion place · Who has qualified, who is out and each player's chances will appear later in
+        the season. Totals don't yet include the WTA's new option to replace a WTA 1000 result with a better WTA 500
+        or 250 one.
+      </p>
+    )}
+    {certainty && <p className="legend">
       Q = qualified: announced by the WTA, or certain whatever happens next · GS = Grand Slam champion place ·
       Out = can't reach a qualifying place whatever happens next · Max = the most points she can still finish
       with. Q, Out and Max are worked out from actual results, not your picks; Q and Out can show up later than
       in reality, never earlier.
-    </p>
+    </p>}
     {chances && (
       <p className="legend">
         Chance = chance to qualify. Chances come from simulating the remaining events with ratings built from this

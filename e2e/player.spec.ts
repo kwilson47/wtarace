@@ -8,7 +8,7 @@ test('the table links to a player profile with her season, which links back into
   await first.click();
   await page.getByRole('link', { name: 'Player Profile' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toContainText(name);
-  await expect(page).toHaveTitle(`${name}: 2026 season results`);
+  await expect(page).toHaveTitle(new RegExp(`^${name}: \\d{4} season results$`));
   await expect(page.getByRole('region', { name: 'Season summary' })).toBeVisible();
   await expect(page.locator('section.tournament').first()).toBeVisible();
   const id = new URL(page.url()).pathname.split('/')[2]!;
@@ -19,7 +19,7 @@ test('the table links to a player profile with her season, which links back into
 });
 
 test('an opponent who is tracked links to her own page', async ({ page }) => {
-  await page.goto('/players/iga-swiatek/');
+  await page.goto('/2026/players/iga-swiatek/');
   const link = page.locator('section.tournament td.opponent a').first();
   const opponent = (await link.textContent())!.trim();
   await link.click();

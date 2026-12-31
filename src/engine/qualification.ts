@@ -26,8 +26,16 @@ export function eventsShort(results: Result[], waived: boolean, tournaments: Tou
   return Math.max(0, min.count - eventsPlayed(results, tournaments, rules));
 }
 
-export function isEligible(results: Result[], waived: boolean, tournaments: Tournament[], rules: Rules): boolean {
-  return eventsShort(results, waived, tournaments, rules) === 0;
+/**
+ * Weeks still to start in which she could play another event that counts toward the minimum. Counted by start
+ * week, so two-week events can make it generous: it's for display only, never for Q or Out.
+ */
+export function minimumWeeksLeft(results: Result[], tournaments: Tournament[], rules: Rules): number {
+  const min = rules.qualification.minEvents;
+  if (!min) return 0;
+  const weekOf = (date: string) => Math.floor((Date.parse(`${date}T00:00:00Z`) / 86_400_000 + 4) / 7); // a Sunday start belongs to the next week
+  const open = tournaments.filter((t) => t.status === 'upcoming' && min.categories.includes(t.category) && !results.some((r) => r.tournamentId === t.id));
+  return new Set(open.map((t) => weekOf(t.startDate))).size;
 }
 
 /** True when the player won (reached the last round of the points table) an event in the champion categories. */

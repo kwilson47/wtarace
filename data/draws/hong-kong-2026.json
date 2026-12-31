@@ -1,0 +1,513 @@
+{
+  "drawSize": 32,
+  "players": [
+    {
+      "wtaId": 312469,
+      "name": "Sorana Cirstea",
+      "country": "RO",
+      "seed": 1,
+      "entry": null
+    },
+    {
+      "wtaId": 328896,
+      "name": "Maria Timofeeva",
+      "country": "UZ",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 230220,
+      "name": "Venus Williams",
+      "country": "US",
+      "seed": null,
+      "entry": "WC"
+    },
+    {
+      "wtaId": 330265,
+      "name": "Mary Stoiana",
+      "country": "US",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 330905,
+      "name": "Elena Pridankina",
+      "country": "RU",
+      "seed": null,
+      "entry": "LL"
+    },
+    {
+      "wtaId": 320124,
+      "name": "Paula Badosa",
+      "country": "ES",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 332168,
+      "name": "Alexandra Shubladze",
+      "country": "RU",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 322222,
+      "name": "Liudmila Samsonova",
+      "country": "RU",
+      "seed": 7,
+      "entry": null
+    },
+    {
+      "wtaId": 333132,
+      "name": "Mika Stojsavljevic",
+      "country": "GB",
+      "seed": null,
+      "entry": "LL"
+    },
+    {
+      "wtaId": 320942,
+      "name": "Sofia Kenin",
+      "country": "US",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 324261,
+      "name": "Dayana Yastremska",
+      "country": "UA",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 326907,
+      "name": "Zeynep Sonmez",
+      "country": "TR",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 323966,
+      "name": "Claire Liu",
+      "country": "US",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 330723,
+      "name": "Tatiana Prozorova",
+      "country": "RU",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 316296,
+      "name": "Viktorija Golubic",
+      "country": "CH",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 319125,
+      "name": "Katie Boulter",
+      "country": "GB",
+      "seed": 8,
+      "entry": null
+    },
+    {
+      "wtaId": 329393,
+      "name": "Talia Gibson",
+      "country": "AU",
+      "seed": 5,
+      "entry": null
+    },
+    {
+      "wtaId": 327182,
+      "name": "Oleksandra Oliynykova",
+      "country": "UA",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 327391,
+      "name": "Katie Volynets",
+      "country": "US",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 317790,
+      "name": "Aliaksandra Sasnovich",
+      "country": "BY",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 321179,
+      "name": "Maddison Inglis",
+      "country": "AU",
+      "seed": null,
+      "entry": "WC"
+    },
+    {
+      "wtaId": 330544,
+      "name": "Maya Joint",
+      "country": "AU",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 329383,
+      "name": "Carol Young Suh Lee",
+      "country": "US",
+      "seed": null,
+      "entry": "LL"
+    },
+    {
+      "wtaId": 318312,
+      "name": "Maria Sakkari",
+      "country": "GR",
+      "seed": 4,
+      "entry": null
+    },
+    {
+      "wtaId": 326376,
+      "name": "Xinyu Wang",
+      "country": "CN",
+      "seed": 6,
+      "entry": null
+    },
+    {
+      "wtaId": 327378,
+      "name": "Adithya Karunaratne",
+      "country": "HK",
+      "seed": null,
+      "entry": "WC"
+    },
+    {
+      "wtaId": 329505,
+      "name": "Antonia Ruzic",
+      "country": "HR",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 329198,
+      "name": "Alina Charaeva",
+      "country": "AM",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 326568,
+      "name": "Himeno Sakatsume",
+      "country": "JP",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
+      "wtaId": 330808,
+      "name": "Tereza Valentova",
+      "country": "CZ",
+      "seed": null,
+      "entry": null
+    },
+    {
+      "wtaId": 333111,
+      "name": "Emerson Jones",
+      "country": "AU",
+      "seed": null,
+      "entry": "LL"
+    },
+    {
+      "wtaId": 330332,
+      "name": "Alexandra Eala",
+      "country": "PH",
+      "seed": 2,
+      "entry": null
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "a": 316296,
+      "b": 319125,
+      "winner": 319125,
+      "score": "6-2 7-6(2)",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 323966,
+      "b": 330723,
+      "winner": 323966,
+      "score": "6-2 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 327391,
+      "b": 317790,
+      "winner": 317790,
+      "score": "6-3 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 329383,
+      "b": 318312,
+      "winner": 318312,
+      "score": "6-1 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 230220,
+      "b": 330265,
+      "winner": 330265,
+      "score": "6-2 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 326376,
+      "b": 327378,
+      "winner": 326376,
+      "score": "6-1 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 324261,
+      "b": 326907,
+      "winner": 326907,
+      "score": "6-4 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 329393,
+      "b": 327182,
+      "winner": 329393,
+      "score": "7-6(5) 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 321179,
+      "b": 330544,
+      "winner": 330544,
+      "score": "7-5 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 312469,
+      "b": 328896,
+      "winner": 312469,
+      "score": "7-6(6) 1-6 7-5",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 326568,
+      "b": 330808,
+      "winner": 330808,
+      "score": "6-3 7-5",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 332168,
+      "b": 322222,
+      "winner": 332168,
+      "score": "5-7 6-1 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 333111,
+      "b": 330332,
+      "winner": 330332,
+      "score": "6-4 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 330905,
+      "b": 320124,
+      "winner": 330905,
+      "score": "7-5 0-0",
+      "outcome": "retired"
+    },
+    {
+      "round": 1,
+      "a": 333132,
+      "b": 320942,
+      "winner": 333132,
+      "score": "6-3 4-6 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 1,
+      "a": 329505,
+      "b": 329198,
+      "winner": 329505,
+      "score": "7-6(5) 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 329393,
+      "b": 317790,
+      "winner": 317790,
+      "score": "6-1 5-7 7-6(7)",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 323966,
+      "b": 319125,
+      "winner": 323966,
+      "score": "7-5 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 330544,
+      "b": 318312,
+      "winner": 318312,
+      "score": "4-6 6-3 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 326376,
+      "b": 329505,
+      "winner": 329505,
+      "score": "6-3 4-6 6-2",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 330905,
+      "b": 332168,
+      "winner": 332168,
+      "score": "6-7(6) 6-1 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 333132,
+      "b": 326907,
+      "winner": 326907,
+      "score": "7-6(5) 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 330808,
+      "b": 330332,
+      "winner": 330332,
+      "score": "6-4 7-6(7)",
+      "outcome": "played"
+    },
+    {
+      "round": 2,
+      "a": 312469,
+      "b": 330265,
+      "winner": 312469,
+      "score": "7-5 6-1",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 326907,
+      "b": 323966,
+      "winner": 323966,
+      "score": "6-1 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 312469,
+      "b": 332168,
+      "winner": 332168,
+      "score": "6-2 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 317790,
+      "b": 318312,
+      "winner": 318312,
+      "score": "6-2 6-3",
+      "outcome": "played"
+    },
+    {
+      "round": 3,
+      "a": 329505,
+      "b": 330332,
+      "winner": 330332,
+      "score": "7-6(7) 7-5",
+      "outcome": "played"
+    },
+    {
+      "round": 4,
+      "a": 332168,
+      "b": 323966,
+      "winner": 323966,
+      "score": "7-5 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 4,
+      "a": 318312,
+      "b": 330332,
+      "winner": 330332,
+      "score": "7-5 3-6 6-4",
+      "outcome": "played"
+    },
+    {
+      "round": 5,
+      "a": 323966,
+      "b": 330332,
+      "winner": 323966,
+      "score": "6-3 6-0",
+      "outcome": "played"
+    }
+  ],
+  "lines": [
+    312469,
+    328896,
+    230220,
+    330265,
+    330905,
+    320124,
+    332168,
+    322222,
+    333132,
+    320942,
+    324261,
+    326907,
+    323966,
+    330723,
+    316296,
+    319125,
+    329393,
+    327182,
+    327391,
+    317790,
+    321179,
+    330544,
+    329383,
+    318312,
+    326376,
+    327378,
+    329505,
+    329198,
+    326568,
+    330808,
+    333111,
+    330332
+  ]
+}

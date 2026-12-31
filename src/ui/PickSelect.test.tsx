@@ -63,4 +63,12 @@ describe('PickSelect', () => {
     setup('bea', 'clash');
     expect(screen.getByText('Watch out')).toBeInTheDocument();
   });
+
+  it('offers matches won, not rounds lost in, at a team event', () => {
+    const raw = rawSeason();
+    raw.rules.pointsTables['united-cup'] = [{ round: 'UC0', label: '0 match wins', points: 1 }, { round: 'UC3', label: '3 match wins', points: 5 }, { round: 'W', label: '5 match wins', points: 9 }];
+    raw.tournaments = raw.tournaments.map((t) => (t.id === 'clash' ? { ...t, drawType: 'united-cup' } : t));
+    setup('bea', 'clash', parseOrThrow(raw));
+    expect(optionTexts()).toEqual(['Not playing', '0 match wins', '3 match wins', '5 match wins']);
+  });
 });

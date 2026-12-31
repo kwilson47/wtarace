@@ -26,6 +26,13 @@ describe('updateSeason: totals', () => {
     expect(updateSeason(raw, snap).problems).toContain('Cat Gamma is tracked but missing from the race ranking feed.');
   });
 
+  it('accepts a tracked player who has no points yet and so is not on the list', () => {
+    const raw = updaterSeason();
+    raw.players.push({ id: 'new', wtaId: 50, name: 'New Star', country: 'US', officialRaceTotal: 0, results: [] });
+    raw.rules.trackedPlayerCount = 4;
+    expect(updateSeason(raw, snapshot(updaterSeason())).problems).toEqual([]);
+  });
+
   it('never changes the input it was given', () => {
     const raw = updaterSeason();
     const copy = structuredClone(raw);
@@ -336,3 +343,44 @@ describe('updateSeason: draw sheets and live newcomers', () => {
   });
 });
 
+describe('updateSeason: a team event (United Cup)', () => {
+  const setUp = (status: string) => {
+    const raw = updaterSeason();
+    raw.rules.pointsTables['united-cup'] = [{ round: 'UC0', label: '0 wins', points: 1 }, { round: 'UC2RR', label: '2 wins', points: 9 }];
+    const cup = { id: 'cup', wtaId: 950, name: 'United Cup', category: 'WTA500', drawType: 'united-cup', startDate: '2026-10-01', endDate: '2026-10-04' };
+    const snap = snapshot(raw);
+    raw.tournaments.push({ ...cup, status: 'in-progress', byes: [] });
+    snap.calendar.push({ ...cup, tournamentGroup: { id: 950, name: 'UNITED CUP' }, year: 2026, title: 'United Cup', city: 'SYDNEY', level: 'WTA 500', status, singlesDrawSize: 0 });
+    snap.eventMatches['950'] = [];
+    snap.eventPlayers['950'] = { events: [] };
+    const posted = (points: number | null) => [playerMatch({ tourn_nbr: '950', player_1: '3', points_champ_1: points })];
+    return { raw, snap, posted };
+  };
+  const cup = (r: ReturnType<typeof updateSeason>) => r.raw.tournaments.find((t) => t.id === 'cup')!;
+
+  it("doesn't block while it's under way, though it has no draw", () => {
+    const { raw, snap } = setUp('live');
+    const result = updateSeason(raw, snap);
+    expect(result.problems).toEqual([]);
+    expect(cup(result).status).toBe('in-progress');
+  });
+
+  it('waits after it ends until points are posted', () => {
+    const { raw, snap, posted } = setUp('past');
+    snap.playerMatches['3'] = posted(null);
+    expect(playerFeedsNeeded(raw, snap).sort()).toEqual([1, 2, 3]);
+    const result = updateSeason(raw, snap);
+    expect(result.problems).toEqual([]);
+    expect(cup(result).status).toBe('in-progress');
+  });
+
+  it("adds each player's result from her own feed once the official totals include it", () => {
+    const { raw, snap, posted } = setUp('past');
+    snap.playerMatches['3'] = posted(9);
+    snap.race = raceRows(raw, { cat: 149 });
+    const result = updateSeason(raw, snap);
+    expect(result.problems).toEqual([]);
+    expect(cup(result).status).toBe('completed');
+    expect(result.raw.players.find((p) => p.id === 'cat')!.results).toContainEqual({ tournamentId: 'cup', round: 'UC2RR', points: 9 });
+  });
+});

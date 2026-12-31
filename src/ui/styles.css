@@ -194,3 +194,6 @@ select { font: inherit; max-width: 100%; }
 .scenario-notes { border: 1px solid var(--accent); border-radius: 6px; padding: 8px 12px; margin: 0 0 16px; background: var(--qualifier-bg); }
 .scenario-notes h2 { font-size: 1rem; margin: 0 0 4px; }
 .scenario-notes ul { margin: 0 0 4px; padding-left: 20px; }
+.season-picker { display: flex; gap: 12px; margin: 4px 0; font-size: 0.9rem; }
+.season-picker a { color: var(--accent-text); }
+.season-picker a[aria-current='page'] { color: var(--fg); font-weight: 600; text-decoration: none; }

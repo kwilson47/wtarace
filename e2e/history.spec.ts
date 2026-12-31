@@ -5,7 +5,7 @@ test('race over time: from the standings, add a player, switch to positions, and
   await page.getByRole('link', { name: 'Race over time →' }).click();
   await expect(page).toHaveURL(/\/race-history\/$/);
   await expect(page.locator('path.series')).toHaveCount(10);
-  await page.getByRole('checkbox', { name: 'Elena Rybakina' }).uncheck();
+  await page.getByRole('checkbox', { checked: true }).first().uncheck();
   await expect(page.locator('path.series')).toHaveCount(9);
   await page.getByRole('radio', { name: 'Position' }).check();
   await expect(page).toHaveURL(/view=rank/);

@@ -8,7 +8,7 @@ const SHOWN = 10;
 
 /** The race top 10 under the visitor's picks, plus any qualifier ranked lower (the Grand Slam champion place). */
 export function RaceImpact({ season, scenario }: { season: Season; scenario: Scenario }) {
-  const rows = projectStandings(season.players, scenario, season.tournaments, season.rules);
+  const rows = projectStandings(season.players, scenario, season.tournaments, season.rules, { allowTime: true });
   const shown = rows.filter((r, i) => i < SHOWN || r.projectedQualifier !== null);
   const lastQualifier = [...shown].reverse().find((r) => r.projectedQualifier !== null);
   return (

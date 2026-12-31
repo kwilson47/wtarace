@@ -1,6 +1,6 @@
 import { drawMatches } from './draws';
 import type { FeedSnapshot, RaceRow } from './feedTypes';
-import { TOP, type RawSeason } from './shared';
+import { ADD_LIMIT, TOP, type RawSeason } from './shared';
 
 /**
  * Points each player has already earned at events under way (not yet credited), by WTA id: the round she has reached, from the
@@ -33,16 +33,20 @@ export function livePoints(raw: RawSeason, snap: FeedSnapshot): Map<number, numb
 /**
  * Untracked players to add: anyone in the race feed's top `top`, anyone whose live total (race points plus
  * points from events under way) puts her in the live top `top`, and anyone whose live total is level with or
- * above the lowest tracked player's, so no untracked player ever ranks above one we track. Ordered by race ranking.
+ * above the lowest tracked player's, so no untracked player in the race's (live) top `ADD_LIMIT` ranks above one we
+ * track. Tracked players missing from the feed have no points. Ordered by race ranking.
  */
 export function newcomers(raw: RawSeason, snap: FeedSnapshot, top = TOP): (RaceRow & { live: number })[] {
   const tracked = new Set(raw.players.map((p) => p.wtaId));
   const live = livePoints(raw, snap);
   const rows = snap.race.map((r) => ({ ...r, live: r.points + (live.get(r.player.id) ?? 0) }));
-  const liveTop = new Set([...rows].sort((a, b) => b.live - a.live).slice(0, top).map((r) => r.player.id));
-  const trackedLive = rows.filter((r) => tracked.has(r.player.id)).map((r) => r.live);
+  const byLive = [...rows].sort((a, b) => b.live - a.live).map((r) => r.player.id);
+  const liveTop = new Set(byLive.slice(0, top));
+  const near = new Set(byLive.slice(0, ADD_LIMIT));
+  const liveById = new Map(rows.map((r) => [r.player.id, r.live]));
+  const trackedLive = raw.players.flatMap((p) => (p.wtaId === undefined ? [] : [liveById.get(p.wtaId) ?? live.get(p.wtaId) ?? 0]));
   const lowestTracked = trackedLive.length > 0 ? Math.min(...trackedLive) : Number.POSITIVE_INFINITY;
   return rows
-    .filter((r) => !tracked.has(r.player.id) && (r.ranking <= top || liveTop.has(r.player.id) || r.live >= lowestTracked))
+    .filter((r) => !tracked.has(r.player.id) && (r.ranking <= top || liveTop.has(r.player.id) || (near.has(r.player.id) && r.live >= lowestTracked)))
     .sort((a, b) => a.ranking - b.ranking);
 }

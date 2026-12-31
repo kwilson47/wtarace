@@ -16,6 +16,8 @@ export interface Ctx {
 
 /** The race's top players must always be tracked, so the Q/Out bound on untracked players holds. */
 export const TOP = 40;
+/** Beyond the top, players are added down to the lowest tracked one, but never from below this place. */
+export const ADD_LIMIT = 100;
 
 export const yearOf = (t: { startDate: string }) => Number(t.startDate.slice(0, 4));
 
