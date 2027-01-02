@@ -93,6 +93,13 @@
       "entry": null
     },
     {
+      "wtaId": 322534,
+      "name": "Kayla Day",
+      "country": "US",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
       "wtaId": 330291,
       "name": "Taylah Preston",
       "country": "AU",
@@ -128,6 +135,13 @@
       "entry": null
     },
     {
+      "wtaId": 311779,
+      "name": "Shuai Zhang",
+      "country": "CN",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
       "wtaId": 332150,
       "name": "Lilli Tagger",
       "country": "AT",
@@ -140,6 +154,13 @@
       "country": "UA",
       "seed": null,
       "entry": null
+    },
+    {
+      "wtaId": 322280,
+      "name": "Lucia Bronzetti",
+      "country": "IT",
+      "seed": null,
+      "entry": "Q"
     },
     {
       "wtaId": 330482,
@@ -161,6 +182,13 @@
       "country": "AT",
       "seed": null,
       "entry": null
+    },
+    {
+      "wtaId": 328631,
+      "name": "Noma Noha Akugue",
+      "country": "DE",
+      "seed": null,
+      "entry": "Q"
     },
     {
       "wtaId": 330364,
@@ -210,6 +238,13 @@
       "country": "AU",
       "seed": null,
       "entry": "WC"
+    },
+    {
+      "wtaId": 317790,
+      "name": "Aliaksandra Sasnovich",
+      "country": "BY",
+      "seed": null,
+      "entry": "Q"
     },
     {
       "wtaId": 316956,
@@ -268,6 +303,13 @@
       "entry": null
     },
     {
+      "wtaId": 320926,
+      "name": "Jil Teichmann",
+      "country": "CH",
+      "seed": null,
+      "entry": "Q"
+    },
+    {
       "wtaId": 327845,
       "name": "Daria Snigur",
       "country": "UA",
@@ -316,7 +358,7 @@
     326482,
     320760,
     "bye",
-    null,
+    322534,
     330291,
     319280,
     320567,
@@ -324,16 +366,16 @@
     320983,
     328120,
     "bye",
-    null,
+    311779,
     332150,
     325338,
-    null,
+    322280,
     "bye",
     330482,
     326408,
     "bye",
     325601,
-    null,
+    328631,
     330364,
     320277,
     "bye",
@@ -343,7 +385,7 @@
     325936,
     322082,
     330544,
-    null,
+    317790,
     "bye",
     316956,
     322191,
@@ -356,7 +398,7 @@
     326384,
     325410,
     "bye",
-    null,
+    320926,
     327845,
     329409,
     320728,
